@@ -1,6 +1,6 @@
 # ⚡ Rapid Prototypes
 
-**11 non-AI ideas** that can be built solo in 2-6 weeks — zero AI, zero computer vision, maximum impact.
+**20 non-AI ideas** that can be built solo in 2-6 weeks — zero AI, zero computer vision, maximum impact.
 
 ---
 
@@ -25,6 +25,15 @@ Each of these solves a pressing problem for **millions of underserved users** us
 | **09** | [BhuLekh — Land Records App](bhulekh-land-records-app.md) | API Search + Maps + Documents | 3-4 weeks | ★★☆☆☆ | 200M+ landholding households |
 | **10** | [Setu — Government Form Assistant](setu-government-form-assistant.md) | Form Engine + DigiLocker + Workflow | 3-4 weeks | ★★☆☆☆ | 1.4B Indian citizens |
 | **11** | [JalSathi — Water Testing Network](jalsathi-water-testing-network.md) | Maps + SMS + Crowdsourcing | 4-6 weeks | ★★★☆☆ | 100M+ exposed to contaminated water |
+| **12** | [Emergency Alert Mesh Network](emergency-alert-mesh-network.md) | LoRa + ESP32 + Solar | 4-6 weeks | ★★★☆☆ | Disaster-prone rural districts |
+| **13** | [Blood Availability & Donor Network](blood-availability-donor-network.md) | WhatsApp + e-RaktKosh | 4-6 weeks | ★★★☆☆ | 14-15M units needed/yr |
+| **14** | [Farm-Gate Price Discovery Board](farm-gate-price-discovery-board.md) | SMS + Twilio + CRUD | 3-4 weeks | ★★☆☆☆ | 146M farm holdings |
+| **15** | [Rental Deposit & Tenancy Assistant](rental-deposit-tenancy-assistant.md) | CRUD + Photo Evidence + Doc Gen | 3-4 weeks | ★★☆☆☆ | ₹1.26L Cr locked deposits |
+| **16** | [Flood-Depth Mapper & Safe Routing](monsoon-flood-depth-mapper.md) | Maps + Crowdsource + IMD | 4-6 weeks | ★★★☆☆ | Crores of monsoon commuters |
+| **17** | [Generic Medicine Price-Gap Finder](generic-medicine-price-gap-finder.md) | OCR + Price Engine + Directory | 3-5 weeks | ★★☆☆☆ | Crores paying OOP for medicines |
+| **18** | [E-Waste Pickup with EPR Trail](household-ewaste-pickup-epr.md) | Booking + Marketplace + Ledger | 4-6 weeks | ★★★☆☆ | $1.5B informal recycling chain |
+| **19** | [Stray-Bite & Sterilization Tracker](stray-bite-sterilization-tracker.md) | Maps + Crowdsource + PEP Finder | 4-6 weeks | ★★★☆☆ | 47L+ bite cases/yr |
+| **20** | [Power-Cut Compensation Claimer](powercut-compensation-claimer.md) | Outage Log + Claim Gen | 2-4 weeks | ★★☆☆☆ | Crores of DISCOM consumers |
 
 ## Quick Start
 

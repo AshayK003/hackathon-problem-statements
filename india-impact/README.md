@@ -1,6 +1,6 @@
 # 🇮🇳 India Impact
 
-**5 AI projects** solving India's invisible infrastructure problems — where the DPI exists but the intelligent application layer doesn't.
+**11 projects** solving India's invisible infrastructure problems — where the DPI exists but the intelligent application layer doesn't.
 
 ---
 
@@ -21,6 +21,12 @@ Each of these problems targets a specific structural inefficiency in India's eco
 | 03 | [JalGuru — Water Quality Intelligence](jalguru-water-quality-intelligence.md) | 100M+ exposed to contaminated groundwater | 7/10 | 6/10 | 6/10 | 8-10w |
 | 04 | [Nyaya Sahayak — Court Case Navigator](nyaya-sahayak-court-case-navigator.md) | 52M pending cases, 13.5yr avg resolution | 9/10 | 4/10 | 7/10 | 8-12w |
 | 05 | [Sarthak — Government Scheme Agent](sarthak-government-scheme-agent.md) | 800M+ eligible not claiming ₹7.67L Cr in schemes | 8/10 | 4/10 | 8/10 | 8-10w |
+| 06 | [Air Quality Intelligence & Early Warning](air-quality-intelligence-early-warning.md) | 1.67M deaths/yr from air pollution | 7/10 | 5/10 | 6/10 | 10-14w |
+| 07 | [Women Safety Route Intelligence](women-safety-route-intelligence.md) | 50%+ women affected by unsafe routes | 8/10 | 5/10 | 7/10 | 8-12w |
+| 08 | [Public Transit Optimisation](public-transit-optimization.md) | 70M daily bus riders | 7/10 | 4/10 | 7/10 | 12-16w |
+| 09 | [Senior Fraud Shield — Digital Arrest Defense](digital-arrest-senior-fraud-shield.md) | ~3L complaints, ₹4,000Cr lost in 3 yrs | 9/10 | 6/10 | 6/10 | 4-6w |
+| 10 | [EPFO Claim Tracker](epfo-pension-claim-tracker.md) | 7Cr+ subscribers, lakhs of claims stuck 20+ days | 8/10 | 6/10 | 6/10 | 4-6w |
+| 11 | [Ayushman Denial Reporter](ayushman-denial-reporter.md) | 41Cr+ card holders, cash demanded despite cashless cover | 8/10 | 6/10 | 6/10 | 3-5w |
 
 ## Quick Start by Builder Profile
 

@@ -38,7 +38,7 @@ A searchable index of all problem statements in this repository.
 | 09 | InformedYou — Consent Simplifier | [us-civic-tech/informedyou-consent-simplifier.md](us-civic-tech/informedyou-consent-simplifier.md) | 6w | health, clinical-trials, LLM |
 | 10 | SchoolEquityWatch — Funding Transparency | [us-civic-tech/school-funding-transparency-analyzer.md](us-civic-tech/school-funding-transparency-analyzer.md) | 12-16w | education, equity, data |
 
-### 🇮🇳 India Impact (8 problems)
+### 🇮🇳 India Impact (11 problems)
 
 | # | Problem | File | Build Time | Tags |
 |---|---------|------|-----------|------|
@@ -50,8 +50,11 @@ A searchable index of all problem statements in this repository.
 | 06 | Air Quality Intelligence & Early Warning | [india-impact/air-quality-intelligence-early-warning.md](india-impact/air-quality-intelligence-early-warning.md) | 10-14w | environment, health, satellite, ML |
 | 07 | Women Safety Route Intelligence | [india-impact/women-safety-route-intelligence.md](india-impact/women-safety-route-intelligence.md) | 8-12w | public-safety, urban, routing, India |
 | 08 | Public Transit Optimisation for Indian Cities | [india-impact/public-transit-optimization.md](india-impact/public-transit-optimization.md) | 12-16w | transportation, urban, transit, India |
+| 09 | Senior Fraud Shield — Digital Arrest Defense | [india-impact/digital-arrest-senior-fraud-shield.md](india-impact/digital-arrest-senior-fraud-shield.md) | 4-6w | cyber-fraud, elderly, family-safety, India |
+| 10 | EPFO Claim Tracker | [india-impact/epfo-pension-claim-tracker.md](india-impact/epfo-pension-claim-tracker.md) | 4-6w | social-security, grievance, EPFO, India |
+| 11 | Ayushman Denial Reporter | [india-impact/ayushman-denial-reporter.md](india-impact/ayushman-denial-reporter.md) | 3-5w | health, insurance, grievance, India |
 
-### ⚡ Rapid Prototypes (14 problems)
+### ⚡ Rapid Prototypes (20 problems)
 
 | # | Problem | File | Build Time | Tags |
 |---|---------|------|-----------|------|
@@ -69,6 +72,12 @@ A searchable index of all problem statements in this repository.
 | 12 | Emergency Alert Mesh Network | [rapid-prototype/emergency-alert-mesh-network.md](rapid-prototype/emergency-alert-mesh-network.md) | 4-6w | disaster, IoT, hardware, India |
 | 13 | Blood Availability & Donor Network | [rapid-prototype/blood-availability-donor-network.md](rapid-prototype/blood-availability-donor-network.md) | 4-6w | health, blood, WhatsApp, India |
 | 14 | Farm-Gate Price Discovery Board | [rapid-prototype/farm-gate-price-discovery-board.md](rapid-prototype/farm-gate-price-discovery-board.md) | 3-4w | agriculture, SMS, India |
+| 15 | Rental Deposit & Tenancy Assistant | [rapid-prototype/rental-deposit-tenancy-assistant.md](rapid-prototype/rental-deposit-tenancy-assistant.md) | 3-4w | housing, legal, deposits, India |
+| 16 | Flood-Depth Mapper & Safe Routing | [rapid-prototype/monsoon-flood-depth-mapper.md](rapid-prototype/monsoon-flood-depth-mapper.md) | 4-6w | urban, flooding, maps, India |
+| 17 | Generic Medicine Price-Gap Finder | [rapid-prototype/generic-medicine-price-gap-finder.md](rapid-prototype/generic-medicine-price-gap-finder.md) | 3-5w | health, generics, OCR, India |
+| 18 | E-Waste Pickup with EPR Trail | [rapid-prototype/household-ewaste-pickup-epr.md](rapid-prototype/household-ewaste-pickup-epr.md) | 4-6w | e-waste, circular-economy, EPR, India |
+| 19 | Stray-Bite & Sterilization Tracker | [rapid-prototype/stray-bite-sterilization-tracker.md](rapid-prototype/stray-bite-sterilization-tracker.md) | 4-6w | public-safety, animals, maps, India |
+| 20 | Power-Cut Compensation Claimer | [rapid-prototype/powercut-compensation-claimer.md](rapid-prototype/powercut-compensation-claimer.md) | 2-4w | energy, consumer-rights, claims, India |
 
 ### 🧠 Frontier AI Platforms (12 problems)
 
@@ -94,8 +103,8 @@ A searchable index of all problem statements in this repository.
 | Build Time | Problem Set |
 |-----------|------------|
 | **2-3 weeks** | Village Grain Bank, Medicine Stock Visibility |
-| **3-4 weeks** | Infrastructure Defect Reporter, Procurement Data Quality Monitor, BhuLekh, Setu, **Farm-Gate Price Discovery Board** |
-| **4-6 weeks** | Informal Worker Skills Passport, School Resource Transparency Map, Annapurna, RathLink, JalSathi, **Emergency Alert Mesh Network**, **Blood Availability & Donor Network** |
+| **3-4 weeks** | Infrastructure Defect Reporter, Procurement Data Quality Monitor, BhuLekh, Setu, **Farm-Gate Price Discovery Board**, Rental Deposit Assistant, Generic Medicine Finder, Power-Cut Claimer |
+| **4-6 weeks** | Informal Worker Skills Passport, School Resource Transparency Map, Annapurna, RathLink, JalSathi, **Emergency Alert Mesh Network**, **Blood Availability & Donor Network**, Flood-Depth Mapper, E-Waste Pickup, Stray-Bite Tracker, Fraud Shield, EPFO Tracker, Ayushman Reporter |
 | **6-8 weeks** | CivicFeed, FOIAbot, PredatoryGuard, UtilityCoach, InformedYou |
 | **8-10 weeks** | JalGuru, Sarthak, **Ocean Plastic River Watch** |
 | **8-12 weeks** | Workers Compass, DecodeMyBill, ProSe Navigator, HousingKey, Kisaan Marg, Nyaya Sahayak, **Women Safety Route Intelligence** |
@@ -126,7 +135,7 @@ A searchable index of all problem statements in this repository.
 | | **Mobile Development** | Maternal Health, Crop Disease, Informal Worker Passport, Housing Design, RathLink |
 | | **IoT / Hardware** | Post-Harvest Loss, Maternal Health, **Emergency Alert Mesh Network** (LoRa, ESP32) |
 | | **Data Engineering** | Procurement Data Quality, School Resource Map, SchoolEquityWatch, Homelessness Prevention (court + benefits data), AMR Surveillance (lab data) |
-| | **WhatsApp/Twilio** | Village Grain Bank, Medicine Stock, Infrastructure Defect, Kisaan Marg, Nyaya Sahayak, Sarthak, Annapurna, JalSathi, **Blood Availability & Donor Network**, **Farm-Gate Price Discovery Board** |
+| | **WhatsApp/Twilio** | Village Grain Bank, Medicine Stock, Infrastructure Defect, Kisaan Marg, Nyaya Sahayak, Sarthak, Annapurna, JalSathi, **Blood Availability & Donor Network**, **Farm-Gate Price Discovery Board**, Flood-Depth Mapper, Stray-Bite Tracker, E-Waste Pickup |
 | | **React Native / Offline** | Informal Worker Passport, School Resource Map, RathLink |
 | | **API Integration** | BhuLekh, Setu, Annapurna, Vyavastha |
 | | **Government DPI APIs** | Vyavastha, Nyaya Sahayak, Sarthak, BhuLekh, Setu, Annapurna |
@@ -137,6 +146,9 @@ A searchable index of all problem statements in this repository.
 | | **Time Series / Risk Prediction** | Wildfire Risk (XGBoost), Homelessness Prevention, Youth MH Triage, Perinatal MH, AMR Resistance Prediction, Dementia Behavior |
 | | **Routing / Spatial Optimization** | **Women Safety Route Intelligence**, **Public Transit Optimisation** |
 | | **Indian Language NLP** | **Misinformation Resilience**, **Personalized Learning Path Generator** |
+| | **Grievance / Claims Workflows** | EPFO Claim Tracker (EPFiGMS, CPGRAMS), Ayushman Denial Reporter (14555, CGRMS), Power-Cut Claimer (CGRF, SoP rates) |
+| | **Document Generation** | Rental Deposit Assistant (demand letters), EPFO Tracker (declaration forms), Power-Cut Claimer (CGRF complaints) |
+| | **Price / Rate Engines** | Generic Medicine Finder (molecule equivalence), Power-Cut Claimer (SoP tables), E-Waste Pickup (payout estimator) |
 
 ---
 
@@ -144,16 +156,18 @@ A searchable index of all problem statements in this repository.
 
 | Domain | Problems |
 |--------|----------|
-| **Public Health** | Maternal Health, Medicine Stock, InformedYou, DecodeMyBill, JalGuru, AMR Surveillance & Prescribing, Youth MH Crisis Triage, Perinatal Mental Health, **Blood Availability & Donor Network** |
+| **Public Health** | Maternal Health, Medicine Stock, InformedYou, DecodeMyBill, JalGuru, AMR Surveillance & Prescribing, Youth MH Crisis Triage, Perinatal Mental Health, **Blood Availability & Donor Network**, Generic Medicine Finder, Ayushman Denial Reporter |
 | **Agriculture** | Post-Harvest Loss, Crop Disease, Village Grain Bank, Kisaan Marg, **Farm-Gate Price Discovery Board** |
 | **Governance & Welfare** | Procurement Fraud, CivicFeed, FOIAbot, Procurement Data Quality, Sarthak, Annapurna, Setu, BhuLekh |
-| **Housing & Urban** | Climate Housing, HousingKey, Infrastructure Defect, Homelessness Prevention Early Warning, **Urban Heat Vulnerability Mapping** |
-| **Environment & Water** | Informal Waste, Algal Bloom, Groundwater, JalGuru, JalSathi, RathLink, **Ocean Plastic River Watch** |
+| **Housing & Urban** | Climate Housing, HousingKey, Infrastructure Defect, Homelessness Prevention Early Warning, **Urban Heat Vulnerability Mapping**, Rental Deposit Assistant, Flood-Depth Mapper |
+| **Environment & Water** | Informal Waste, Algal Bloom, Groundwater, JalGuru, JalSathi, RathLink, **Ocean Plastic River Watch**, E-Waste Pickup |
 | **Education** | School Resource Optimizer, SchoolEquityWatch, School Resource Map, Youth MH Triage, **Personalized Learning Path Generator** |
 | **Legal & Justice** | Workers Compass, ProSe Navigator, Nyaya Sahayak |
 | **Science** | Scientific Reproducibility Engine |
 | **Labor** | Informal Worker Passport |
-| **Energy** | UtilityCoach |
+| **Energy** | UtilityCoach, Power-Cut Compensation Claimer |
+| **Elder Safety** | Senior Fraud Shield (Digital Arrest Defense) |
+| **Social Security** | EPFO Claim Tracker |
 | **Finance** | PredatoryGuard |
 | **Business & MSME** | Vyavastha, SMB Cybersecurity Compliance |
 | **Land** | BhuLekh |
@@ -165,7 +179,8 @@ A searchable index of all problem statements in this repository.
 | **Food Security** | Food Waste Surplus Redistribution |
 | **Cybersecurity** | SMB Cybersecurity Compliance |
 | **Environment & Air** | **Air Quality Intelligence & Early Warning** |
-| **Public Safety** | **Women Safety Route Intelligence** |
+| **Public Safety** | **Women Safety Route Intelligence**, Stray-Bite Tracker |
+| **Animal Welfare** | Stray-Bite & Sterilization Tracker |
 | **Transportation** | **Public Transit Optimisation** |
 | **Misinformation** | **Misinformation Resilience (Indian Languages)** |
 
@@ -177,5 +192,5 @@ A searchable index of all problem statements in this repository.
 |--------|----------|
 | **Global South / General** | Maternal Health, Procurement Fraud, Informal Waste, Post-Harvest Loss, Harmful Algal Bloom, Scientific Reproducibility, Crop Disease, Groundwater, School Optimizer, Climate Housing, Village Grain Bank, Medicine Stock, Infrastructure Defect, Procurement Data Quality, Worker Passport, School Resource Map, AMR Surveillance, Food Waste Redistribution, **Urban Heat Vulnerability Mapping**, **Ocean Plastic River Watch** |
 | **United States** | CivicFeed, Workers Compass, FOIAbot, DecodeMyBill, ProSe Navigator, PredatoryGuard, UtilityCoach, HousingKey, InformedYou, SchoolEquityWatch, Youth MH Crisis Triage, Clinical Trial Matching, Homelessness Prevention, Dementia Caregiver, Wildfire Risk, Perinatal Mental Health, SMB Cybersecurity Compliance |
-| **India** | Kisaan Marg, Vyavastha, JalGuru, Nyaya Sahayak, Sarthak, Annapurna, RathLink, BhuLekh, Setu, JalSathi, **Air Quality Intelligence**, **Women Safety Route Intelligence**, **Public Transit Optimisation**, **Emergency Alert Mesh Network**, **Blood Availability & Donor Network**, **Farm-Gate Price Discovery Board**, **Misinformation Resilience**, **Personalized Learning Path Generator** |
+| **India** | Kisaan Marg, Vyavastha, JalGuru, Nyaya Sahayak, Sarthak, Annapurna, RathLink, BhuLekh, Setu, JalSathi, **Air Quality Intelligence**, **Women Safety Route Intelligence**, **Public Transit Optimisation**, **Emergency Alert Mesh Network**, **Blood Availability & Donor Network**, **Farm-Gate Price Discovery Board**, **Misinformation Resilience**, **Personalized Learning Path Generator**, Senior Fraud Shield, EPFO Tracker, Ayushman Reporter, Rental Deposit Assistant, Flood-Depth Mapper, Generic Medicine Finder, E-Waste Pickup, Stray-Bite Tracker, Power-Cut Claimer |
 | **Global Policy / Tech Governance** | Algorithmic Bias Auditing |

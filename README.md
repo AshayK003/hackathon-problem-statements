@@ -2,12 +2,12 @@
 
 ### Real-world problems for hackathons, college projects, and developer portfolios. Ready to build. Open for contributions.
 
-This is the largest curated collection of **real-world problem statements** (56 problems across 5 tracks) — built for hackathons, college major/minor projects, capstones, and developer portfolios. Every problem is grounded in actual data, peer-reviewed research, and serves real stakeholders — not hypotheticals.
+This is the largest curated collection of **real-world problem statements** (65 problems across 5 tracks) — built for hackathons, college major/minor projects, capstones, and developer portfolios. Every problem is grounded in actual data, peer-reviewed research, and serves real stakeholders — not hypotheticals.
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub Repo Stars](https://img.shields.io/badge/github-stars-social?style=social&label=Star)](https://github.com/AshayK003/hackathon-problem-statements)
-[![Problems](https://img.shields.io/badge/problems-56-8A2BE2)](INDEX.md)
+[![Problems](https://img.shields.io/badge/problems-65-8A2BE2)](INDEX.md)
 [![Research Papers Cited](https://img.shields.io/badge/papers-200%2B-blue)](INDEX.md)
 [![Datasets Linked](https://img.shields.io/badge/datasets-100%2B-success)](INDEX.md)
 
@@ -21,9 +21,9 @@ This is the largest curated collection of **real-world problem statements** (56 
 |-------|--------|-----------|----------|
 | 🌍 [Global South Impact](global-south-impact/) | **12 problems** | 8 weeks–18 months | Teams with ML + domain expertise |
 | 🇺🇸 [US Civic Tech](us-civic-tech/) | **10 problems** | 6–16 weeks | Teams building for consumer impact |
-| 🇮🇳 [India Impact](india-impact/) | **8 problems** | 8–16 weeks | Solo devs with DPI API experience |
+| 🇮🇳 [India Impact](india-impact/) | **11 problems** | 8–16 weeks | Solo devs with DPI API experience |
 | 🧠 [Frontier AI Platforms](frontier-platforms/) | **12 problems** | 2–6 months | Solo devs tackling systemic risks |
-| ⚡ [Rapid Prototypes](rapid-prototype/) | **14 problems** | 2–6 weeks | Solo devs, weekend hackathons |
+| ⚡ [Rapid Prototypes](rapid-prototype/) | **20 problems** | 2–6 weeks | Solo devs, weekend hackathons |
 
 ---
 
@@ -160,7 +160,7 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 
 ### 🇮🇳 [India Impact](india-impact/) — AI on India's DPI Layer
 
-**8 problems** targeting India's Digital Public Infrastructure (DPI). Unlike US civic tech (fragmented) or generic Global South problems (pre-DPI), India's plumbing is built — APIs exist for land records, court cases, agricultural prices, and 740+ government schemes. But the **intelligent application layer** is missing.
+**11 problems** targeting India's Digital Public Infrastructure (DPI). Unlike US civic tech (fragmented) or generic Global South problems (pre-DPI), India's plumbing is built — APIs exist for land records, court cases, agricultural prices, and 740+ government schemes. But the **intelligent application layer** is missing.
 
 | # | Problem | Type | MVP | Startup Potential |
 |---|---------|------|-----|------------------|
@@ -172,6 +172,9 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 | 06 | [Air Quality Intelligence & Early Warning](india-impact/air-quality-intelligence-early-warning.md) | Satellite AOD + CPCB monitors + ML | **10–14 wks** | 1.67M deaths/yr |
 | 07 | [Women Safety Route Intelligence](india-impact/women-safety-route-intelligence.md) | Safety-aware routing + OSM + crime data | **8–12 wks** | 50%+ women affected |
 | 08 | [Public Transit Optimisation](india-impact/public-transit-optimization.md) | GTFS-less route optimisation | **12–16 wks** | 70M daily bus riders |
+| 09 | [Senior Fraud Shield — Digital Arrest Defense](india-impact/digital-arrest-senior-fraud-shield.md) | Scam drills + family alert graph | **4–6 wks** | ₹4,000 Cr lost in 3 yrs |
+| 10 | [EPFO Claim Tracker](india-impact/epfo-pension-claim-tracker.md) | Rejection decoder + escalation packs | **4–6 wks** | 7Cr+ subscribers |
+| 11 | [Ayushman Denial Reporter](india-impact/ayushman-denial-reporter.md) | Denial-rate map + grievance drafts | **3–5 wks** | 41Cr+ card holders |
 
 **🏁 Best startup bet:** [Vyavastha](india-impact/vyavastha-msme-compliance-copilot.md) (MSMEs pay ₹13–17L/yr for compliance — will pay for a cheaper alternative)
 
@@ -202,7 +205,7 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 
 ### ⚡ [Rapid Prototypes](rapid-prototype/) — Build for Impact in a Weekend
 
-**14 non-AI ideas** scoped for solo developers and weekend hackathons. No AI, no computer vision — just solid engineering that changes lives. Pure CRUD, maps, WhatsApp bots, LoRa mesh networks, and SMS services.
+**20 non-AI ideas** scoped for solo developers and weekend hackathons. No AI, no computer vision — just solid engineering that changes lives. Pure CRUD, maps, WhatsApp bots, LoRa mesh networks, and SMS services.
 
 | # | Problem | Stack | Build Time | Learning Curve |
 |---|---------|-------|-----------|---------------|
@@ -220,6 +223,12 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 | **12** | [Emergency Alert Mesh Network](rapid-prototype/emergency-alert-mesh-network.md) | LoRa + ESP32 + Solar | **4–6 wks** | ★★★☆☆ |
 | **13** | [Blood Availability & Donor Network](rapid-prototype/blood-availability-donor-network.md) | WhatsApp + e-RaktKosh | **4–6 wks** | ★★★☆☆ |
 | **14** | [Farm-Gate Price Discovery Board](rapid-prototype/farm-gate-price-discovery-board.md) | SMS + Twilio + CRUD | **3–4 wks** | ★★☆☆☆ |
+| **15** | [Rental Deposit & Tenancy Assistant](rapid-prototype/rental-deposit-tenancy-assistant.md) | CRUD + Photo Evidence + Doc Gen | **3–4 wks** | ★★☆☆☆ |
+| **16** | [Flood-Depth Mapper & Safe Routing](rapid-prototype/monsoon-flood-depth-mapper.md) | Maps + Crowdsource + IMD | **4–6 wks** | ★★★☆☆ |
+| **17** | [Generic Medicine Price-Gap Finder](rapid-prototype/generic-medicine-price-gap-finder.md) | OCR + Price Engine + Directory | **3–5 wks** | ★★☆☆☆ |
+| **18** | [E-Waste Pickup with EPR Trail](rapid-prototype/household-ewaste-pickup-epr.md) | Booking + Marketplace + Ledger | **4–6 wks** | ★★★☆☆ |
+| **19** | [Stray-Bite & Sterilization Tracker](rapid-prototype/stray-bite-sterilization-tracker.md) | Maps + Crowdsource + PEP Finder | **4–6 wks** | ★★★☆☆ |
+| **20** | [Power-Cut Compensation Claimer](rapid-prototype/powercut-compensation-claimer.md) | Outage Log + Claim Gen | **2–4 wks** | ★★☆☆☆ |
 
 **🏁 24-hour hackathon pick:** [Village Grain Bank Manager](rapid-prototype/village-grain-bank-manager.md) or [Medicine Stock Visibility](rapid-prototype/medicine-stock-visibility.md)
 
@@ -288,7 +297,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Three ways to contribute:
 | Feature | This Repo | Typical Hackathon Problems |
 |---------|-----------|---------------------------|
 | **Real data sources** | ✅ Every problem has linked datasets and API endpoints | ❌ Vague or absent |
-| **Academic grounding** | ✅ 200+ peer-reviewed papers cited across 56 problems | ❌ None |
+| **Academic grounding** | ✅ 200+ peer-reviewed papers cited across 65 problems | ❌ None |
 | **Stakeholder analysis** | ✅ Quantified: who's affected, at what scale, with sources | ❌ None |
 | **MVP scope** | ✅ Build time estimated in weeks or months per problem | ❌ "Build something cool" |
 | **Open-source adjacencies** | ✅ 80+ existing OSS projects mapped per track | ❌ No landscape awareness |
@@ -305,8 +314,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Three ways to contribute:
 | Build Time | What You Can Build |
 |-----------|-------------------|
 | **2–3 weeks** | Village Grain Bank, Medicine Stock Visibility |
-| **3–4 weeks** | Infrastructure Defect Reporter, Procurement Data Quality Monitor, BhuLekh, Setu, **Farm-Gate Price Discovery Board** |
-| **4–6 weeks** | Informal Worker Skills Passport, School Resource Transparency Map, Annapurna, RathLink, JalSathi, **Emergency Alert Mesh Network**, **Blood Availability & Donor Network** |
+| **3–4 weeks** | Infrastructure Defect Reporter, Procurement Data Quality Monitor, BhuLekh, Setu, **Farm-Gate Price Discovery Board**, Rental Deposit Assistant, Generic Medicine Finder, Power-Cut Claimer |
+| **4–6 weeks** | Informal Worker Skills Passport, School Resource Transparency Map, Annapurna, RathLink, JalSathi, **Emergency Alert Mesh Network**, **Blood Availability & Donor Network**, Flood-Depth Mapper, E-Waste Pickup, Stray-Bite Tracker, Fraud Shield, EPFO Tracker, Ayushman Reporter |
 | **6–8 weeks** | CivicFeed, FOIAbot, PredatoryGuard, UtilityCoach, InformedYou |
 | **8–10 weeks** | JalGuru, Sarthak, **Ocean Plastic River Watch** |
 | **8–12 weeks** | Workers Compass, DecodeMyBill, ProSe Navigator, HousingKey, Kisaan Marg, Nyaya Sahayak, **Women Safety Route Intelligence** |
@@ -345,15 +354,15 @@ hackathon-problem-statements/
 ├── global-south-impact/       # 12 problems for the developing world
 │   ├── README.md              # Track overview with quick-start guides
 │   └── 12 problem statements  # Each: problem, data, papers, OSS, criteria
-├── india-impact/              # 8 problems on India's DPI layer
+├── india-impact/              # 11 problems on India's DPI layer
 │   ├── README.md              # Track overview with quick-start guides
-│   └── 8 problem statements
+│   └── 11 problem statements
 ├── us-civic-tech/             # 10 consumer/civic problems for the US
 │   ├── README.md              # Track overview with novelty scores
 │   └── 10 problem statements
-├── rapid-prototype/           # 14 engineering problems, 2–6 weeks each
+├── rapid-prototype/           # 20 engineering problems, 2–6 weeks each
 │   ├── README.md              # Track overview with week-by-week timelines
-│   └── 14 problem statements
+│   └── 20 problem statements
 ├── frontier-platforms/        # 12 AI-governance/health problems
 │   └── 12 problem statements  # Each: problem, regulatory framework, data
 ├── _PROBLEM_TEMPLATE.md       # Template for submitting new problems
@@ -368,10 +377,10 @@ hackathon-problem-statements/
 
 | Metric | Count |
 |--------|-------|
-| Total problem statements | **56** (and growing) |
+| Total problem statements | **65** (and growing) |
 | Tracks | **5** (Global South, US Civic Tech, India Impact, Frontier AI Platforms, Rapid Prototypes) |
-| AI/ML problems | **42** |
-| Pure engineering problems | **14** |
+| AI/ML problems | **43** |
+| Pure engineering problems | **22** |
 | Research papers cited | **200+** |
 | Datasets and APIs linked | **100+** |
 | Open-source adjacencies mapped | **80+** |
