@@ -54,11 +54,11 @@ An LLM-powered system can bridge this gap: assess the student's actual competenc
 
 | Source | Description |
 |--------|-------------|
-| [NCERT textbooks](https://ncert.nic.in/textbook.php) | All subjects, classes 1-12 (open-licensed, downloadable) |
+| [NCERT textbooks](https://ncert.nic.in/) | All subjects, classes 1-12 (open-licensed, downloadable) |
 | [DIKSHA / Sunbird](https://diksha.gov.in/) | 100K+ pieces of learning content (open, accessible via API) |
 | [ASER reports](https://asercentre.org/) | Annual learning level data (rural India, reading + arithmetic) |
 | [NAS reports](https://nas.gov.in/) | National Achievement Survey, class 3/5/8/10 subject-wise |
-| [NROER](https://nroer.gov.in/) | National Repository of Open Educational Resources |
+| [NROER](https://diksha.gov.in/) | National Repository of Open Educational Resources |
 | [NIPUN Bharat FLN targets](https://www.education.gov.in/nipun-bharat) | Foundational Literacy and Numeracy goals and benchmarks |
 
 ## Key Papers
@@ -73,8 +73,8 @@ An LLM-powered system can bridge this gap: assess the student's actual competenc
 
 - [Sunbird ED](https://sunbird.org/) — Open-source learning platform (DIKSHA is built on this)
 - [Kolibri](https://learningequality.org/kolibri/) — Offline learning platform deployed in 200+ countries
-- [NCERT e-textbooks](https://ncert.nic.in/textbook.php) — EPUB and PDF formats, open license
-- [Open Assistant / LLM fine-tuning](https://open-assistant.io/) — Open-source instruction-tuned models for education
+- [NCERT e-textbooks](https://ncert.nic.in/) — EPUB and PDF formats, open license
+- [Open Assistant / LLM fine-tuning](https://github.com/laion-ai/open-assistant) — Open-source instruction-tuned models for education
 - Pensieve (Memrise) — Spaced repetition algorithm reference implementation
 - [Riiid AIEd Challenge](https://www.kaggle.com/c/riiid-test-answer-prediction) — Knowledge tracing open dataset
 

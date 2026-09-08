@@ -52,7 +52,7 @@ An open-source comment intelligence platform that:
 |---|---|
 | [Regulations.gov API v4](https://open.gsa.gov/api/regulationsgov/) | 7M+ regulatory documents and public comments |
 | [Federal Register API](https://www.federalregister.gov/developers/api/v1) | Official rulemaking notices and timelines |
-| [CDO Council pilot data](https://www.cdo.gov/ai-pilot/) | Agency AI-assisted rulemaking experiments |
+| [Federal data resources](https://resources.data.gov/) | Agency open data and AI experiment resources |
 | [FCC Net Neutrality dataset](https://www.fcc.gov/ecfs/search/) | 22M+ net neutrality comments (classic scale test) |
 
 ## Key Papers

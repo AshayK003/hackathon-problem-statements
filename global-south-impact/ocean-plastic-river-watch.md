@@ -49,7 +49,7 @@ What is needed is an open platform that fuses satellite imagery (Sentinel-2 for 
 
 | Source | Description |
 |--------|-------------|
-| [Sentinel-2 (ESA)](https://scihub.copernicus.eu/) | 10m multispectral imagery → macroplastic detection in rivers (free, 5-day revisit) |
+| [Sentinel-2 (ESA)](https://dataspace.copernicus.eu/) | 10m multispectral imagery → macroplastic detection in rivers (free, 5-day revisit) |
 | [GRDC River Discharge](https://grdc.bafg.de/) | Global river discharge data from 10,000+ gauging stations |
 | [World Bank What a Waste](https://datatopics.worldbank.org/what-a-waste/) | Country-level waste generation and composition data |
 | [Global Plastic Watch](https://globalplasticwatch.org/) | Satellite-detected plastic waste sites (open data) |

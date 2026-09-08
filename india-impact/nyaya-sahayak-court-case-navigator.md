@@ -57,7 +57,7 @@ There is no consumer-facing legal tool that helps a litigant understand their ca
 | [ECOURTS District Data](https://districts.ecourts.gov.in/) | District court case information and cause lists |
 | [Indian Kanoon](https://indiankanoon.org/) | Largest open database of Indian case law and judgments |
 | [National Judicial Data Grid](https://njdg.ecourts.gov.in/) | Aggregate case statistics and pendency metrics |
-| [LawCentral API](https://www.lawcentral.in/) | Legal research API (academic access available) |
+| LawCentral API | Legal research API (academic access available) |
 
 ## Key Papers
 

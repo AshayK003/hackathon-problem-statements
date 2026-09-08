@@ -69,7 +69,7 @@ An energy assistance navigator that:
 ## Open Source Adjacencies
 
 - Various state LIHEAP tools (none are open-source or reusable)
-- [Benefits Data Trust](https://bdtrust.org/) — Benefits screening platforms (non-energy specific)
+- Benefits Data Trust — Benefits screening platforms (non-energy specific)
 - [Code for America's GetCalFresh/GetYourBenefits](https://github.com/codeforamerica) — Benefits application tools (pattern to follow)
 - [LIHEAP state toolkits](https://liheapch.acf.hhs.gov/tools.htm) — Static PDF toolkits, not software
 

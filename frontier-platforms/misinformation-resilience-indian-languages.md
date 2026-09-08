@@ -51,7 +51,7 @@ Existing fact-checking organisations (BOOM, Alt News, SM Hoax Slayer, Vishvas Ne
 | Source | Description |
 |--------|-------------|
 | [AI4Bharat IndicNLP Catalog](https://github.com/AI4Bharat/indicnlp_catalog) | Datasets, embeddings, and models for 10+ Indian languages |
-| [Shakti Fact-Checking Dataset](https://shakti.github.io/) | Shared task dataset for fact-checking in Indian languages |
+| [Shakti Fact-Checking Dataset](https://shakti.org.in/) | Shared task dataset for fact-checking in Indian languages |
 | [Multilingual Fake News Dataset (Zenodo)](https://zenodo.org/records/11408512) | Gujarati, Hindi, Marathi, Telugu fake news with labels |
 | [YouTube Data API](https://developers.google.com/youtube/v3) | Comment scraping for misinformation monitoring |
 | [Alt News / BOOM archives](https://www.altnews.in/) | Verified fact-checks in Hindi and English (scraped with permission) |

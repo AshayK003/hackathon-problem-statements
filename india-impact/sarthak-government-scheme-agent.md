@@ -59,7 +59,7 @@ The government's own myScheme.gov.in portal took a step in the right direction b
 | [Aadhaar API](https://uidai.gov.in/) | Consent-based identity verification for benefit eligibility (consent required) |
 | Ration card databases | State-level PDS beneficiary lists (API varies by state) |
 | SECC 2011 | Socio-Economic and Caste Census — household deprivation data |
-| [NFHS Surveys](https://rchiips.org/nfhs/) | National Family Health Survey — demographic and welfare data |
+| [NFHS Surveys](https://www.iipsindia.ac.in/) | National Family Health Survey — demographic and welfare data |
 | State scheme portals | State-specific welfare portals (varies by state) |
 | [Udyam Registration](https://udyamregistration.gov.in/) | MSME registration for scheme eligibility |
 

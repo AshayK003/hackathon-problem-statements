@@ -52,7 +52,7 @@ An intelligent public records assistant that:
 | Source | Description |
 |---|---|
 | [MuckRock API](https://www.muckrock.com/api/) | 500K+ real FOIA requests and responses |
-| [FOIAonline](https://foiaonline.regulations.gov/) | Multi-agency FOIA portal |
+| [National FOIA Portal](https://www.foia.gov/) | Multi-agency FOIA portal |
 | DOJ FOIA Annual Reports | Agency-level FOIA performance data |
 | [Reporters Committee FOIA Wiki](https://foia.wiki/) | Legal guidance per jurisdiction |
 | [DocumentCloud](https://www.documentcloud.org/) | 10M+ public documents (post-release) |
@@ -68,7 +68,7 @@ An intelligent public records assistant that:
 ## Open Source Adjacencies
 
 - [MuckRock](https://github.com/MuckRock/muckrock) — Drupal-based FOIA filing platform (full-stack)
-- [FOIA Machine](https://foiamachine.com/) — basic tracking (unmaintained)
+- [FOIA Machine](https://github.com/MuckRock/foiamachine) — basic tracking (unmaintained)
 - DocumentCloud — document management
 - [foia.gov developer resources](https://www.foia.gov/developer.html) — API docs
 

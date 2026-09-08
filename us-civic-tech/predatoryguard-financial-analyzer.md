@@ -57,7 +57,7 @@ A consumer-facing financial product analyzer that:
 | [CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/) | 3.2M+ complaints with company names, products, issues |
 | [FTC Consumer Sentinel](https://www.ftc.gov/enforcement/consumer-sentinel-network) | 5.8M+ fraud reports (2024) |
 | [HMDA (Home Mortgage Disclosure Act)](https://www.consumerfinance.gov/data-research/hmda/) | Mortgage lending patterns, redlining detection |
-| [NCSL Usury Laws](https://www.ncsl.org/financial-services/state-usury-laws) | State-by-state interest rate caps |
+| [NCSL Usury Laws](https://www.ncsl.org/financial-services) | State-by-state interest rate caps |
 | [CFPB Enforcement Actions](https://www.consumerfinance.gov/enforcement/) | Ongoing and settled enforcement cases |
 
 ## Key Papers

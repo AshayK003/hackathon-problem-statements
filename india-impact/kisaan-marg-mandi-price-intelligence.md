@@ -52,7 +52,7 @@ This information asymmetry is not a technical problem — it is a missing AI lay
 |--------|-------------|
 | [Agmarknet API](https://agmarknet.gov.in/) | Daily mandi prices for 3,000+ markets (free, data.gov.in) |
 | [IMD Weather API](https://mausam.imd.gov.in/) | District-level weather forecasts for crop advisory |
-| [CACP Price Policy Reports](https://cacp.dacnet.nic.in/) | Annual price policy reports and MSP recommendations |
+| [CACP Price Policy Reports](https://cacp.da.gov.in/) | Annual price policy reports and MSP recommendations |
 | [CSP / Kisan Credit Card data](https://www.nabard.org/) | Farmer credit and crop pattern data (aggregate) |
 
 ## Key Papers

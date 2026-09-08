@@ -52,7 +52,7 @@ An AI-powered claim navigation assistant that:
 | Source | Description |
 |---|---|
 | [BLS Survey of Occupational Injuries](https://www.bls.gov/iif/) | National injury data, industries, demographics |
-| [OSHA API](https://www.osha.gov/developers) | Safety standards, enforcement data |
+| [OSHA API](https://www.osha.gov/data) | Safety standards, enforcement data |
 | [WCRI Research](https://www.wcrinet.org/) | Workers' comp system benchmarks and AI studies |
 | State WC commission websites | Forms, deadlines, benefit calculators per state |
 | NSC Injury Facts (2024) | Cost and prevalence data |

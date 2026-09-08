@@ -57,7 +57,7 @@ What is missing is a predictive intelligence layer that uses existing data — g
 | [CGWB Aquifer Maps](https://cgwb.gov.in/) | Hydrogeological aquifer maps and groundwater resources |
 | [IMD Rainfall Data](https://mausam.imd.gov.in/) | District and sub-district rainfall for recharge estimation |
 | [NASA GRACE Satellite](https://grace.jpl.nasa.gov/) | Satellite-based groundwater storage change measurements |
-| [USGS Groundwater Watch](https://groundwaterwatch.usgs.gov/) | US contamination monitoring methodology (reference) |
+| [USGS Groundwater Watch](https://waterdata.usgs.gov/) | US contamination monitoring methodology (reference) |
 
 ## Key Papers
 
@@ -69,7 +69,7 @@ What is missing is a predictive intelligence layer that uses existing data — g
 
 ## Open Source Adjacencies
 
-- [USGS Groundwater Watch](https://groundwaterwatch.usgs.gov/) — Methodology reference for groundwater monitoring
+- [USGS Groundwater Watch](https://waterdata.usgs.gov/) — Methodology reference for groundwater monitoring
 - [OpenGeoscience](https://www.opengeoscience.org/) — Open-source geospatial analysis tools
 - [QGIS](https://qgis.org/) — Open-source GIS platform for spatial analysis and mapping
 - [India Water Portal](https://www.indiawaterportal.org/) — Water data and knowledge repository
