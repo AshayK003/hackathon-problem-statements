@@ -6,7 +6,7 @@ A searchable index of all problem statements in this repository.
 
 ## By Track
 
-### 🌍 Global South Impact (12 problems)
+### 🌍 Global South Impact (14 problems)
 
 | # | Problem | File | Build Time | Tags |
 |---|---------|------|-----------|------|
@@ -22,8 +22,10 @@ A searchable index of all problem statements in this repository.
 | 10 | Climate-Resilient Housing Design | [global-south-impact/climate-resilient-housing-design.md](global-south-impact/climate-resilient-housing-design.md) | 10-14mo | housing, climate, generative |
 | 11 | Urban Heat Vulnerability Mapping | [global-south-impact/urban-heat-vulnerability-mapping.md](global-south-impact/urban-heat-vulnerability-mapping.md) | 10-14w | climate, urban, geospatial, heat |
 | 12 | Ocean Plastic River Watch | [global-south-impact/ocean-plastic-river-watch.md](global-south-impact/ocean-plastic-river-watch.md) | 8-10w | environment, marine, satellite, plastic |
+| 13 | River Flood Early Warning for Ungauged Basins | [global-south-impact/river-flood-early-warning-ungauged-basins.md](global-south-impact/river-flood-early-warning-ungauged-basins.md) | 8-12mo | water, flood, deep-learning, satellite |
+| 14 | Index-Based Crop Insurance Payout Design | [global-south-impact/index-based-crop-insurance-payout-design.md](global-south-impact/index-based-crop-insurance-payout-design.md) | 5-7mo | agriculture, insurance, climate, satellite |
 
-### 🇺🇸 US Civic Tech (10 problems)
+### 🇺🇸 US Civic Tech (12 problems)
 
 | # | Problem | File | Build Time | Tags |
 |---|---------|------|-----------|------|
@@ -37,8 +39,10 @@ A searchable index of all problem statements in this repository.
 | 08 | HousingKey — Housing Program Navigator | [us-civic-tech/housingkey-housing-program-navigator.md](us-civic-tech/housingkey-housing-program-navigator.md) | 10-12w | housing, social-services, LLM |
 | 09 | InformedYou — Consent Simplifier | [us-civic-tech/informedyou-consent-simplifier.md](us-civic-tech/informedyou-consent-simplifier.md) | 6w | health, clinical-trials, LLM |
 | 10 | SchoolEquityWatch — Funding Transparency | [us-civic-tech/school-funding-transparency-analyzer.md](us-civic-tech/school-funding-transparency-analyzer.md) | 12-16w | education, equity, data |
+| 11 | SNAP Recertification Navigator | [us-civic-tech/snap-recertification-churn-navigator.md](us-civic-tech/snap-recertification-churn-navigator.md) | 6-8w | snap, benefits, churn, civic-tech |
+| 12 | Eviction Record Sealing Screener | [us-civic-tech/eviction-record-sealing-screener.md](us-civic-tech/eviction-record-sealing-screener.md) | 6-10w | housing, eviction, legal-aid, civic-tech |
 
-### 🇮🇳 India Impact (11 problems)
+### 🇮🇳 India Impact (13 problems)
 
 | # | Problem | File | Build Time | Tags |
 |---|---------|------|-----------|------|
@@ -53,8 +57,10 @@ A searchable index of all problem statements in this repository.
 | 09 | Senior Fraud Shield — Digital Arrest Defense | [india-impact/digital-arrest-senior-fraud-shield.md](india-impact/digital-arrest-senior-fraud-shield.md) | 4-6w | cyber-fraud, elderly, family-safety, India |
 | 10 | EPFO Claim Tracker | [india-impact/epfo-pension-claim-tracker.md](india-impact/epfo-pension-claim-tracker.md) | 4-6w | social-security, grievance, EPFO, India |
 | 11 | Ayushman Denial Reporter | [india-impact/ayushman-denial-reporter.md](india-impact/ayushman-denial-reporter.md) | 3-5w | health, insurance, grievance, India |
+| 12 | PMFBY Claim Verification with Satellite Evidence | [india-impact/pmfby-satellite-claim-verification.md](india-impact/pmfby-satellite-claim-verification.md) | 8-12w | agriculture, insurance, satellite, PMFBY |
+| 13 | Soil Health Card Fertilizer Advisory Audit | [india-impact/soil-health-card-fertilizer-audit.md](india-impact/soil-health-card-fertilizer-audit.md) | 8-10w | agriculture, soil, fertilizer, India |
 
-### ⚡ Rapid Prototypes (20 problems)
+### ⚡ Rapid Prototypes (22 problems)
 
 | # | Problem | File | Build Time | Tags |
 |---|---------|------|-----------|------|
@@ -78,8 +84,10 @@ A searchable index of all problem statements in this repository.
 | 18 | E-Waste Pickup with EPR Trail | [rapid-prototype/household-ewaste-pickup-epr.md](rapid-prototype/household-ewaste-pickup-epr.md) | 4-6w | e-waste, circular-economy, EPR, India |
 | 19 | Stray-Bite & Sterilization Tracker | [rapid-prototype/stray-bite-sterilization-tracker.md](rapid-prototype/stray-bite-sterilization-tracker.md) | 4-6w | public-safety, animals, maps, India |
 | 20 | Power-Cut Compensation Claimer | [rapid-prototype/powercut-compensation-claimer.md](rapid-prototype/powercut-compensation-claimer.md) | 2-4w | energy, consumer-rights, claims, India |
+| 21 | Bus Stop Infrastructure Audit | [rapid-prototype/bus-stop-infrastructure-audit.md](rapid-prototype/bus-stop-infrastructure-audit.md) | 3-4w | transit, maps, crowdsourcing, OSM |
+| 22 | Community Fridge Expiry & Sharing Tracker | [rapid-prototype/community-fridge-expiry-tracker.md](rapid-prototype/community-fridge-expiry-tracker.md) | 2-3w | food-waste, inventory, community, expiry |
 
-### 🧠 Frontier AI Platforms (12 problems)
+### 🧠 Frontier AI Platforms (14 problems)
 
 | # | Problem | File | Build Time | Tags |
 |---|---------|------|-----------|------|
@@ -95,6 +103,8 @@ A searchable index of all problem statements in this repository.
 | 10 | SMB Cybersecurity Compliance | [frontier-platforms/smb-cybersecurity-compliance.md](frontier-platforms/smb-cybersecurity-compliance.md) | 2-3mo | cybersecurity, compliance, SMB, GRC |
 | 11 | Misinformation Resilience (Indian Languages) | [frontier-platforms/misinformation-resilience-indian-languages.md](frontier-platforms/misinformation-resilience-indian-languages.md) | 3-4mo | misinformation, NLP, Indian-languages, multimodal |
 | 12 | Personalized Learning Path Generator | [frontier-platforms/personalized-learning-path-generator.md](frontier-platforms/personalized-learning-path-generator.md) | 3-4mo | education, LLM, offline, India |
+| 13 | Deepfake Detection Audit Benchmark for Election Media | [frontier-platforms/deepfake-detection-audit-benchmark.md](frontier-platforms/deepfake-detection-audit-benchmark.md) | 3-4mo | deepfake, elections, ai-governance, evaluation |
+| 14 | AI Agent Safety Evaluation Harness | [frontier-platforms/ai-agent-safety-evaluation-harness.md](frontier-platforms/ai-agent-safety-evaluation-harness.md) | 3-4mo | ai-agents, safety, evaluation, governance |
 
 ---
 
@@ -102,24 +112,24 @@ A searchable index of all problem statements in this repository.
 
 | Build Time | Problem Set |
 |-----------|------------|
-| **2-3 weeks** | Village Grain Bank, Medicine Stock Visibility |
-| **3-4 weeks** | Infrastructure Defect Reporter, Procurement Data Quality Monitor, BhuLekh, Setu, **Farm-Gate Price Discovery Board**, Rental Deposit Assistant, Generic Medicine Finder, Power-Cut Claimer |
+| **2-3 weeks** | Village Grain Bank, Medicine Stock Visibility, **Community Fridge Expiry & Sharing Tracker** |
+| **3-4 weeks** | Infrastructure Defect Reporter, Procurement Data Quality Monitor, BhuLekh, Setu, **Farm-Gate Price Discovery Board**, Rental Deposit Assistant, Generic Medicine Finder, Power-Cut Claimer, **Bus Stop Infrastructure Audit** |
 | **4-6 weeks** | Informal Worker Skills Passport, School Resource Transparency Map, Annapurna, RathLink, JalSathi, **Emergency Alert Mesh Network**, **Blood Availability & Donor Network**, Flood-Depth Mapper, E-Waste Pickup, Stray-Bite Tracker, Fraud Shield, EPFO Tracker, Ayushman Reporter |
-| **6-8 weeks** | CivicFeed, FOIAbot, PredatoryGuard, UtilityCoach, InformedYou |
-| **8-10 weeks** | JalGuru, Sarthak, **Ocean Plastic River Watch** |
-| **8-12 weeks** | Workers Compass, DecodeMyBill, ProSe Navigator, HousingKey, Kisaan Marg, Nyaya Sahayak, **Women Safety Route Intelligence** |
+| **6-8 weeks** | CivicFeed, FOIAbot, PredatoryGuard, UtilityCoach, InformedYou, **SNAP Recertification Navigator** |
+| **8-10 weeks** | JalGuru, Sarthak, **Ocean Plastic River Watch**, **Soil Health Card Fertilizer Advisory Audit** |
+| **8-12 weeks** | Workers Compass, DecodeMyBill, ProSe Navigator, HousingKey, Kisaan Marg, Nyaya Sahayak, **Women Safety Route Intelligence**, **PMFBY Claim Verification**, **Eviction Record Sealing Screener** |
 | **10-12 weeks** | Kisaan Marg |
 | **10-14 weeks** | **Air Quality Intelligence & Early Warning**, **Urban Heat Vulnerability Mapping** |
 | **12-16 weeks** | SchoolEquityWatch, Climate-Resilient Housing, Vyavastha, **Public Transit Optimisation** |
 | **2-3 months** | Algorithmic Bias Auditing, Perinatal Mental Health, SMB Cybersecurity Compliance |
-| **3-4 months** | Youth Mental Health Triage, Clinical Trial Matching, Dementia Caregiver, Food Waste, **Misinformation Resilience**, **Personalized Learning Path Generator** |
+| **3-4 months** | Youth Mental Health Triage, Clinical Trial Matching, Dementia Caregiver, Food Waste, **Misinformation Resilience**, **Personalized Learning Path Generator**, **Deepfake Detection Audit Benchmark**, **AI Agent Safety Evaluation Harness** |
 | **3-5 months** | Wildfire Risk & Preparedness |
 | **4-5 months** | Homelessness Prevention Early Warning |
 | **4-6 months** | AMR Surveillance & Prescribing Support |
-| **5-7 months** | Procurement Fraud, Offline Crop Disease, School Resource Optimizer |
+| **5-7 months** | Procurement Fraud, Offline Crop Disease, School Resource Optimizer, **Index-Based Crop Insurance Payout Design** |
 | **6-8 months** | Maternal Health, Informal Waste, Post-Harvest Loss |
 | **8-10 months** | Harmful Algal Bloom |
-| **8-12 months** | Scientific Reproducibility Engine |
+| **8-12 months** | Scientific Reproducibility Engine, **River Flood Early Warning for Ungauged Basins** |
 | **12-18 months** | Groundwater Depletion Forecasting |
 
 ---

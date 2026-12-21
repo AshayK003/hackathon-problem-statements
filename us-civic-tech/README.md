@@ -1,6 +1,6 @@
 # 🇺🇸 US Civic Tech
 
-**10 consumer/civic projects** that navigate America's broken regulatory and social systems.
+**12 consumer/civic projects** that navigate America's broken regulatory and social systems.
 
 ---
 
@@ -24,6 +24,8 @@ Every opportunity here creates an **AI-powered consumer advocate** for an inform
 | 08 | [HousingKey — Housing Program Navigator](housingkey-housing-program-navigator.md) | 20M+ households with worst-case needs | 8/10 | 10-12w | Defining domestic crisis |
 | 09 | [InformedYou — Consent Simplifier](informedyou-consent-simplifier.md) | 2.5M+ trial participants/year | 7/10 | 6w | Ethical research |
 | 10 | [SchoolEquityWatch — Funding Transparency](school-funding-transparency-analyzer.md) | 50M+ K-12 students | 7/10 | 12-16w | **Best OSS community potential** |
+| 11 | [SNAP Recertification Navigator](snap-recertification-churn-navigator.md) | 40M+ SNAP participants | 9/10 | 6-8w | Paperwork churn prevention |
+| 12 | [Eviction Record Sealing Screener](eviction-record-sealing-screener.md) | Renters with filings in screening reports | 9/10 | 6-10w | Sealing-law discovery |
 
 ## Quick Start by Goal
 

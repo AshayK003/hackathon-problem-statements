@@ -62,8 +62,8 @@ What is missing is a predictive intelligence layer that uses existing data — g
 ## Key Papers
 
 1. CGWB (2025). *Annual Groundwater Quality Report 2024-25*. Central Ground Water Board, Ministry of Jal Shakti.
-3. Singh, C.K. et al. (2024). *Machine Learning for Fluoride Contamination Prediction in Indian Aquifers*. Journal of Water and Health.
-5. WHO (2022). *Guidelines for Drinking-Water Quality, 4th Edition*. World Health Organization.
+2. Singh, C.K. et al. (2024). *Machine Learning for Fluoride Contamination Prediction in Indian Aquifers*. Journal of Water and Health.
+3. WHO (2022). *Guidelines for Drinking-Water Quality, 4th Edition*. World Health Organization.
 
 ## Open Source Adjacencies
 

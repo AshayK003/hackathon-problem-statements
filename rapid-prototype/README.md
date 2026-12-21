@@ -34,6 +34,8 @@ Each of these solves a pressing problem for **millions of underserved users** us
 | **18** | [E-Waste Pickup with EPR Trail](household-ewaste-pickup-epr.md) | Booking + Marketplace + Ledger | 4-6 weeks | ★★★☆☆ | $1.5B informal recycling chain |
 | **19** | [Stray-Bite & Sterilization Tracker](stray-bite-sterilization-tracker.md) | Maps + Crowdsource + PEP Finder | 4-6 weeks | ★★★☆☆ | 47L+ bite cases/yr |
 | **20** | [Power-Cut Compensation Claimer](powercut-compensation-claimer.md) | Outage Log + Claim Gen | 2-4 weeks | ★★☆☆☆ | Crores of DISCOM consumers |
+| **21** | [Bus Stop Infrastructure Audit](bus-stop-infrastructure-audit.md) | Maps + Crowdsource + OSM | 3-4 weeks | ★★☆☆☆ | Daily bus riders in every city |
+| **22** | [Community Fridge Expiry & Sharing Tracker](community-fridge-expiry-tracker.md) | QR + Inventory + Expiry Alerts | 2-3 weeks | ★☆☆☆☆ | Neighbourhoods with community fridges |
 
 ## Quick Start
 
