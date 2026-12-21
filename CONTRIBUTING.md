@@ -16,6 +16,7 @@ We welcome contributions that make this the best repository of real-world hackat
 - **Be specific** — Link datasets, APIs, papers, and existing OSS. Scope the MVP.
 - **One file per problem** — Place it under the right track directory.
 - **Follow the template** — Use `_PROBLEM_TEMPLATE.md` for new submissions.
+- **Keep counts in sync** — When adding or removing a problem, update the track README table, `INDEX.md`, and the problem counts in `README.md` and `CITATION.cff` in the same PR.
 
 ## PR Process
 
