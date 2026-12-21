@@ -433,6 +433,13 @@ A real-world project with actual data, a working demo, and documented architectu
 
 ---
 
+## Related resources
+
+- **[Free India APIs, Verified](https://github.com/AshayK003/awesome-india-free-apis)** — no-key & free-tier APIs useful for India Impact builds (pincode, IFSC, MFAPI NAV, mandi prices, weather, gov data), each live-tested with auth/limits documented.
+- **[Indian Test Data Fixtures](https://github.com/AshayK003/indian-test-data-fixtures)** — checksum-valid synthetic PAN/GSTIN/IFSC test data for forms and fintech features.
+
+---
+
 ## License
 
 **MIT** — use, fork, remix, build a company on it. If you start a business based on one of these, [let us know](https://github.com/AshayK003) — we'd love to feature it.
