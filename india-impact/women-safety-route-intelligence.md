@@ -61,8 +61,8 @@ The result is a mobility tax: women spend more time, money, and cognitive effort
 1. Viswanath, K. & Basu, A. (2023). *Safetipin: Using data to create safe public spaces for women*. ICRW.
 2. ADB (2022). *Using Data to Improve Women's Safety in Cities and Transport*. Asian Development Bank Blog.
 3. NCRB (2024). *Crime in India: Annual Report*. National Crime Records Bureau.
-4. CHI (2023). *Crowdsourcing Data for Safer Travel Experiences for Women in India*. ACM CHI.
-5. World Bank (2022). *Handbook for Gender-Inclusive Urban Planning and Design*.
+4. Huang et al. (2023). *Crowdsourcing Data for Safer Travel Experiences for Women in India*. ACM CHI.
+5. World Bank (2020). *Handbook for Gender-Inclusive Urban Planning and Design*.
 
 ## Open Source Adjacencies
 

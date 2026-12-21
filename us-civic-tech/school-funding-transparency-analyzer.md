@@ -65,8 +65,8 @@ An interactive school funding transparency and equity analyzer that:
 ## Key Papers
 
 - Baker & Knight (2025) — Does money matter? Education funding and student outcomes
-- EdTrust (2022) — Equal is not good enough: within-district funding inequities
-- Jackson (2021) — School spending and student outcomes (Quarterly Journal of Economics)
+- EdTrust (2014) — Equal is not good enough: within-district funding inequities
+- Jackson et al. (2016) — "The Effects of School Spending on Educational and Economic Outcomes" — *Quarterly Journal of Economics*
 - Education Law Center — Making the Grade: annual state funding report
 - Albert Shanker Institute — School funding equity analysis
 

@@ -52,10 +52,7 @@ status: published
 
 ## Key Papers
 
-- ML Prediction of Antibiotic Resistance from Structure (2025) — *Nature Scientific Reports*. >85% AUC
-- AI in Drug Resistance Management (2025) — *PMC*. Comprehensive review
-- Forecasting AMR Trends using WHO GLASS (2026) — *arXiv*. First ML study on GLASS
-- Jin et al. (2022) — "ML for AMR Prediction: Current State and Future Directions" — *Clinical Microbiology Reviews*
+- Artificial intelligence in drug resistance management (2025) — *PMC*. Comprehensive review
 
 ## Open Source Adjacencies
 

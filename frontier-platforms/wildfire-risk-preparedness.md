@@ -54,10 +54,8 @@ Wildfires are worsening (climate change: 2-5x more acres than 50 years ago). FAI
 ## Key Papers
 
 - Xu et al. (2025) — "Deep Learning for Wildfire Risk Prediction" — *ISPRS J Photogrammetry*
-- USC Generative AI for Wildfire Spread (2024) — CNN encoder-decoder
 - DSS for Community Resilience Review (2024) — *Heliyon*
 - First Street Foundation Fire Model (2022) — *MDPI Fire*. Peer-reviewed burn probability
-- Wildfire Management Optimization PRISMA Review (2026) — *Springer*. 177 papers
 
 ## Open Source Adjacencies
 

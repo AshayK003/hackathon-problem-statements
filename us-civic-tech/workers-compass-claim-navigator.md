@@ -59,8 +59,6 @@ An AI-powered claim navigation assistant that:
 
 ## Key Papers
 
-- WCRI (2025) — AI in workers' compensation: opportunities and challenges
-- Kognitos (2024) — 40% initial claim error rate analysis
 - NSC (2024) — Workers' compensation injury and cost report
 - National Academy of Social Insurance — Annual WC benefits report
 
@@ -68,7 +66,6 @@ An AI-powered claim navigation assistant that:
 
 - **None exist directly.** This is a greenfield space.
 - [Docassemble](https://docassemble.org/) — document automation platform (could be used for form generation)
-- [FormSwift](https://formswift.com/) — commercial, not open-source; shows demand exists
 
 ## Success Criteria
 

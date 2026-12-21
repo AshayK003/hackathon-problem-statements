@@ -58,9 +58,9 @@ Every organization deploying AI faces a regulatory explosion: EU AI Act, NYC Loc
 ## Open Source Adjacencies
 
 - [AIF360](https://github.com/Trusted-AI/AIF360) — 2.5K stars, IBM/LF AI
-- [FairLearn](https://github.com/microsoft/fairlearn) — 2K stars, Microsoft
+- [FairLearn](https://github.com/fairlearn/fairlearn) — 2K stars, Microsoft
 - [Aequitas](https://github.com/dssg/aequitas) — 760 stars, UChicago DSSG
-- [Giskard](https://github.com/Giskard-AI/giskard) — 4K stars, LLM/ML testing
+- [Giskard](https://github.com/Giskard-AI/giskard-oss) — 4K stars, LLM/ML testing
 - [Credo AI Lens](https://github.com/credo-ai/credoai_lens) — AI governance assessment (archived)
 
 ## Skills Needed

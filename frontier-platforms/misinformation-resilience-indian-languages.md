@@ -52,8 +52,8 @@ Existing fact-checking organisations (BOOM, Alt News, SM Hoax Slayer, Vishvas Ne
 |--------|-------------|
 | [AI4Bharat IndicNLP Catalog](https://github.com/AI4Bharat/indicnlp_catalog) | Datasets, embeddings, and models for 10+ Indian languages |
 | [Shakti Fact-Checking Dataset](https://shakti.org.in/) | Shared task dataset for fact-checking in Indian languages |
-| [Multilingual Fake News Dataset (Zenodo)](https://zenodo.org/records/11408512) | Gujarati, Hindi, Marathi, Telugu fake news with labels |
-| [YouTube Data API](https://developers.google.com/youtube/v3) | Comment scraping for misinformation monitoring |
+| [Multilingual Fake News Dataset (Zenodo)](https://zenodo.org/records/11408513) | Gujarati, Hindi, Marathi, Telugu fake news with labels |
+| [YouTube Data API](https://developers.google.com/youtube/data) | Comment scraping for misinformation monitoring |
 | [Alt News / BOOM archives](https://www.altnews.in/) | Verified fact-checks in Hindi and English (scraped with permission) |
 | [Deepware Scanner (open-source)](https://deepware.ai/) | Open-source deepfake detection (video and audio) |
 | [NASSCOM / MeitY](https://www.meity.gov.in/) | India's proposed misinformation regulation framework |
@@ -63,15 +63,15 @@ Existing fact-checking organisations (BOOM, Alt News, SM Hoax Slayer, Vishvas Ne
 1. Patil, K. et al. (2024). *Multilingual Fake News Detection Dataset: Gujarati, Hindi, Marathi, and Telugu*. Zenodo.
 2. Srihari, V.K. et al. (2025). *Detecting Fake News in Dravidian Languages*. ACL DravidianLangTech.
 3. AI4Bharat (2023). *IndicNLP: Language Models and Datasets for Indian Languages*. ACL.
-4. Shaar, S. et al. (2022). *That is a Known Lie: Detecting Previously Fact-Checked Claims*. ACL.
+4. Shaar, S. et al. (2020). *That is a Known Lie: Detecting Previously Fact-Checked Claims*. ACL.
 5. Alam, F. et al. (2024). *Multimodal Misinformation Detection: A Survey*. ACM Computing Surveys.
 
 ## Open Source Adjacencies
 
 - [AI4Bharat IndicNLP](https://github.com/AI4Bharat/indicnlp_catalog) — Models and datasets for 10+ Indian languages
-- [Deepware Scanner](https://scanner.deepware.ai/) — Open-source deepfake detection
+- [Deepware Scanner](https://deepware.ai/) — Open-source deepfake detection
 - [Google Fact Check Tools API](https://developers.google.com/fact-check/tools/api) — API for previously fact-checked claims
-- [YouTube Data API](https://developers.google.com/youtube/v3) — Comment and video metadata access
+- [YouTube Data API](https://developers.google.com/youtube/data) — Comment and video metadata access
 - [SpeechBrain / RawNet2](https://github.com/speechbrain/speechbrain) — Audio deepfake detection models
 - [LangChain / LlamaIndex](https://www.langchain.com/) — RAG pipeline for evidence retrieval
 

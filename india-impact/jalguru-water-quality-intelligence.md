@@ -62,15 +62,13 @@ What is missing is a predictive intelligence layer that uses existing data — g
 ## Key Papers
 
 1. CGWB (2025). *Annual Groundwater Quality Report 2024-25*. Central Ground Water Board, Ministry of Jal Shakti.
-2. Dhar, R.K. et al. (2023). *Arsenic in South Asia: 30 Years of Research*. Nature Geoscience.
-3. Singh, C.K. et al. (2024). *Machine Learning for Fluoride Contamination Prediction in Indian Aquifers*. Journal of Hydrology.
-4. Chakraborti, D. et al. (2023). *Groundwater Arsenic Contamination in India: 30 Years of Research and Intervention*. Current Science.
+3. Singh, C.K. et al. (2024). *Machine Learning for Fluoride Contamination Prediction in Indian Aquifers*. Journal of Water and Health.
 5. WHO (2022). *Guidelines for Drinking-Water Quality, 4th Edition*. World Health Organization.
 
 ## Open Source Adjacencies
 
 - [USGS Groundwater Watch](https://waterdata.usgs.gov/) — Methodology reference for groundwater monitoring
-- [OpenGeoscience](https://www.opengeoscience.org/) — Open-source geospatial analysis tools
+- [GeoPandas](https://geopandas.org/) — Open-source geospatial analysis tools
 - [QGIS](https://qgis.org/) — Open-source GIS platform for spatial analysis and mapping
 - [India Water Portal](https://www.indiawaterportal.org/) — Water data and knowledge repository
 

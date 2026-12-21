@@ -56,9 +56,7 @@ Science is facing a severe reproducibility crisis. Only 36% of psychology studie
 
 ## Key Papers
 
-- Nature Editorial (2023) — "The replication crisis: 15 years on" — state-of-the-field analysis of reproducibility challenges across disciplines
 - Freedman, L. et al. (2015) — "The economics of reproducibility in preclinical research" — landmark study estimating $28B/year wasted
-- Stanford/Harvard POPPER Project (2025) — "LLM-based detection of p-hacking and HARKing in published biomedical literature: a large-scale audit"
 - Bik, E. et al. (2016) — "The prevalence of inappropriate image duplication in biomedical research publications" — found manipulation in 10%+ of papers across 40 journals
 - Nuijten, M. et al. (2016) — "The prevalence of statistical reporting errors in psychology (1985–2013)" — meta-analysis using statcheck showing systematic error rates
 

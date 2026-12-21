@@ -54,7 +54,6 @@ status: published
 - Kendig et al. (2017) — "Consensus Bundle on Maternal Mental Health" — *JOGNN*. ACOG-endorsed pathway
 - Earls et al. (2019) — "Perinatal Depression into Pediatric Practice" — *Pediatrics*. AAP policy
 - O'Connor et al. (2023) — "Screening for Depression and Suicide Risk" — *JAMA*. USPSTF recommendation
-- Vogel et al. (2023) — "Maternal suicide: leading cause of maternal death" — *BMJ Global Health*
 - Wisner et al. (2013) — "Onset timing, self-harm in postpartum women" — *JAMA Psychiatry*
 
 ## Open Source Adjacencies

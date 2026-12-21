@@ -49,9 +49,7 @@ Governments worldwide spend 10–20% of GDP on public procurement — over $13 t
 
 ## Key Papers
 
-- Schneider dos Santos, C. et al. (2025) — "Graph neural networks for procurement fraud detection: a comparative study on cross-country OCDS data"
-- Utrecht University (2026) — "LLM-assisted red flag detection in public procurement: extracting risk signals from unstructured tender text"
-- Lima, M. et al. (2025) — "Benchmarking anomaly detection methods on BidCorpus: from statistical tests to deep learning"
+- Lima et al. (2025) — "BidCorpus: A multifaceted learning dataset for public procurement" — *Data in Brief*
 
 ## Open Source Adjacencies
 

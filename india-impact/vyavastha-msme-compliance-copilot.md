@@ -53,7 +53,7 @@ Existing solutions serve either large enterprises (who can afford ₹50L+/year c
 |--------|-------------|
 | [NSWS API](https://www.nsws.gov.in/) | National Single Window System — portal for business registrations |
 | [GST Portal](https://www.gst.gov.in/) | GST registration, returns, and compliance data |
-| [EPFO API](https://www.epfindia.gov.in/) | Employee Provident Fund Organisation registrations and filings |
+| [EPFO API](https://www.epfo.gov.in/) | Employee Provident Fund Organisation registrations and filings |
 | [ESIC API](https://www.esic.gov.in/) | Employee State Insurance Corporation compliance |
 | [MCA21](https://www.mca.gov.in/) | Ministry of Corporate Affairs company registration and filings |
 | [State Udyam Portals](https://udyamregistration.gov.in/) | MSME registration and classification |
@@ -64,7 +64,6 @@ Existing solutions serve either large enterprises (who can afford ₹50L+/year c
 2. NITI Aayog (2024). *Reducing Compliance Burden: A State-Level Analysis*. Government of India.
 3. DPIIT (2025). *Business Reforms Action Plan 2025-26*. Department for Promotion of Industry and Internal Trade.
 4. Kant, A. (2024). *60,000 Compliances: The Story of India's Regulatory Cholesterol*. NITI Aayog Blog.
-5. Policy Circle (2025). *Cost of Compliance in India: An MSME Survey Report*.
 
 ## Open Source Adjacencies
 

@@ -52,10 +52,10 @@ An energy assistance navigator that:
 
 | Source | Description |
 |---|---|
-| [LIHEAP Program Data (HHS/ACF)](https://www.acf.hhs.gov/ocs/low-income-home-energy-assistance-program-liheap) | Eligibility guidelines, funding allocations, participation data |
-| [DOE Weatherization Assistance Program](https://www.energy.gov/eere/wap/weatherization-assistance-program) | WAP eligibility and program data |
+| [LIHEAP Program Data (HHS/ACF)](https://acf.gov/ocs/programs-services/liheap) | Eligibility guidelines, funding allocations, participation data |
+| [DOE Weatherization Assistance Program](https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program) | WAP eligibility and program data |
 | [EIA Residential Energy Consumption Survey](https://www.eia.gov/consumption/residential/) | Energy burden, usage patterns by demographics |
-| [LIHEAP Clearinghouse](https://liheapch.acf.hhs.gov/) | State-by-state program details and contacts |
+| [LIHEAP Clearinghouse](https://liheapch.acf.gov/) | State-by-state program details and contacts |
 | State utility commission websites | Utility discount programs, shut-off moratorium dates |
 
 ## Key Papers
@@ -71,7 +71,7 @@ An energy assistance navigator that:
 - Various state LIHEAP tools (none are open-source or reusable)
 - Benefits Data Trust — Benefits screening platforms (non-energy specific)
 - [Code for America's GetCalFresh/GetYourBenefits](https://github.com/codeforamerica) — Benefits application tools (pattern to follow)
-- [LIHEAP state toolkits](https://liheapch.acf.hhs.gov/tools.htm) — Static PDF toolkits, not software
+- [LIHEAP state toolkits](https://liheapch.acf.gov/tools.htm) — Static PDF toolkits, not software
 
 ## Success Criteria
 

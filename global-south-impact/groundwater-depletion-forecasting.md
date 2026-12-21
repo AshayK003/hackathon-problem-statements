@@ -56,12 +56,9 @@ Groundwater is the largest distributed store of freshwater on Earth, serving 2+ 
 
 ## Key Papers
 
-- Sahu, S. et al. (2023) — "A review of machine learning applications for groundwater level prediction in data-scarce regions" — comprehensive review covering LSTMs, ANNs, and hybrid models
 - Sun, A. (2013) — "Predicting groundwater level changes using GRACE data" — establishes feasibility of GRACE-based prediction with ML
-- Rajaee, T. et al. (2023) — "Deep learning for groundwater level forecasting: a systematic review and meta-analysis" — benchmarks across 100+ studies
 - Tiwari, V. et al. (2009) — "Dwindling groundwater resources in northern India, from satellite gravity observations" — Nature paper establishing GRACE-derived groundwater depletion rates
 - Richey, A. et al. (2015) — "Quantifying renewable groundwater stress with GRACE" — global groundwater depletion hotspots and stress indicators
-- Provost, F. et al. (2024) — "Physics-informed neural networks as surrogates for groundwater flow models: application to the High Plains aquifer"
 
 ## Open Source Adjacencies
 

@@ -71,7 +71,7 @@ The challenge is fundamentally different from Western transit systems, where age
 - [GTFS.org](https://gtfs.org/) — GTFS standard and validator tools
 - [OSMnx / OSM](https://github.com/gboeing/osmnx) — Street network and transit stop extraction
 - [MobilityData/awesome-transit](https://github.com/MobilityData/awesome-transit) — Community transit tools catalogue
-- [OpenRouteService](https://openrouteservice.org/) — Route optimisation with custom profiles
+- [OpenRouteService](https://giscience.github.io/openrouteservice/) — Route optimisation with custom profiles
 
 ## Success Criteria
 

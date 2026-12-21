@@ -54,10 +54,8 @@ Harmful algal blooms (HABs) are increasing globally at an alarming rate due to c
 
 ## Key Papers
 
-- Bloomformer-2 (2024) — "Transformer-based spatiotemporal forecasting for harmful algal blooms using satellite data with application to Lake Erie and Utah Lake"
 - NASA ESDS (2024) — "Cyanobacteria Assessment Network (CyAN): satellite-based early warning for freshwater harmful algal blooms" — technical summary of the NASA CyFi dataset and approach
-- Sheikh, M. et al. (2024) — "Transfer learning for lake water quality monitoring in data-sparse regions: adapting deep learning models from well-monitored to unmonitored lakes"
-- Ho, J. & Michalak, A. (2020) — "Challenges in tracking harmful algal blooms: a satellite view" — comprehensive review of remote sensing approaches and limitations
+- Ho, J. & Michalak, A. (2015) — "Challenges in tracking harmful algal blooms: A synthesis of evidence from Lake Erie" — comprehensive review of remote sensing approaches and limitations
 
 ## Open Source Adjacencies
 

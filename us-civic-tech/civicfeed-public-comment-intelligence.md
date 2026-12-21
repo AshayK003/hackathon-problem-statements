@@ -51,14 +51,12 @@ An open-source comment intelligence platform that:
 | Source | Description |
 |---|---|
 | [Regulations.gov API v4](https://open.gsa.gov/api/regulationsgov/) | 7M+ regulatory documents and public comments |
-| [Federal Register API](https://www.federalregister.gov/developers/api/v1) | Official rulemaking notices and timelines |
+| [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1) | Official rulemaking notices and timelines |
 | [Federal data resources](https://resources.data.gov/) | Agency open data and AI experiment resources |
 | [FCC Net Neutrality dataset](https://www.fcc.gov/ecfs/search/) | 22M+ net neutrality comments (classic scale test) |
 
 ## Key Papers
 
-- Salas-Gironés et al. (2024) — LLM-assisted public comment analysis pipeline
-- ScienceDirect (2026) — Large language models for regulatory comment summarization
 - CDO Council (2023) — AI in rulemaking: opportunities and limitations
 - APA Administrative Procedure Act (5 U.S.C. § 553) — legal framework
 
