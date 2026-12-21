@@ -10,6 +10,11 @@ This is the largest curated collection of **real-world problem statements** (65 
 [![Problems](https://img.shields.io/badge/problems-65-8A2BE2)](INDEX.md)
 [![Research Papers Cited](https://img.shields.io/badge/papers-200%2B-blue)](INDEX.md)
 [![Datasets Linked](https://img.shields.io/badge/datasets-100%2B-success)](INDEX.md)
+[![Global South](https://img.shields.io/badge/Global%20South-12-brightgreen)](global-south-impact/)
+[![US Civic Tech](https://img.shields.io/badge/US%20Civic%20Tech-10-blue)](us-civic-tech/)
+[![India Impact](https://img.shields.io/badge/India%20Impact-11-orange)](india-impact/)
+[![Frontier AI](https://img.shields.io/badge/Frontier%20AI-12-purple)](frontier-platforms/)
+[![Rapid Prototypes](https://img.shields.io/badge/Rapid%20Prototypes-20-yellowgreen)](rapid-prototype/)
 
 ---
 
