@@ -61,7 +61,7 @@ An AI-powered consent form simplifier that:
 | [FDA Informed Consent Guidelines](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/informed-consent) | 21 CFR 50, ICH GCP E6 |
 | [NCI Plain Language Glossary](https://www.cancer.gov/publications/dictionaries/cancer-terms) | Medically-accurate plain language definitions |
 | [MedlinePlus](https://medlineplus.gov/) | Consumer-friendly medical information |
-| [FDA Draft Guidance (2023)](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/informed-consent-guidance) | Plain language recommendations |
+| [21 CFR Part 50 — Protection of Human Subjects](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-50) | FDA informed consent regulation for clinical investigations |
 
 ## Key Papers
 

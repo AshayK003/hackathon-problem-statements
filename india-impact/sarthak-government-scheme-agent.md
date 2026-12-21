@@ -76,7 +76,7 @@ The government's own myScheme.gov.in portal took a step in the right direction b
 - [OpenFisca](https://openfisca.org/) — Open-source rules engine for tax/benefit simulation (France reference)
 - [PolicyEngine](https://policyengine.org/) — US policy simulation engine (design reference)
 - [India DPI Stack APIs](https://www.digitalindia.gov.in/) — Aadhaar, DigiLocker, UMANG, UPI APIs
-- [OpenBudget India](https://openbudgetsindia.org/) — Open fiscal data on scheme budgets
+- [OpenBudget India (archived)](https://web.archive.org/web/20250108183019/https://openbudgetsindia.org/) — Open fiscal data on scheme budgets
 
 ## Success Criteria
 

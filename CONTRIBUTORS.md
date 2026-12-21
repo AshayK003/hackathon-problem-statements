@@ -9,6 +9,7 @@ Every contribution—whether it's code, documentation, ideas, testing, or bug re
 | Name | GitHub | Role | Contributions |
 |------|--------|------|---------------|
 | Ashay K | @AshayK003 | Maintainer | 💡 Ideas, 📖 Documentation |
+| Mahi Jain | @mahijain723 | Contributor | 📖 Documentation |
 
 ---
 

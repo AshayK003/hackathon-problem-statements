@@ -54,7 +54,7 @@ An intelligent public records assistant that:
 | [MuckRock API](https://www.muckrock.com/api/) | 500K+ real FOIA requests and responses |
 | [National FOIA Portal](https://www.foia.gov/) | Multi-agency FOIA portal |
 | DOJ FOIA Annual Reports | Agency-level FOIA performance data |
-| [Reporters Committee FOIA Wiki](https://foia.wiki/) | Legal guidance per jurisdiction |
+| [Reporters Committee FOIA Resources](https://www.rcfp.org/foia/) | Legal guidance per jurisdiction |
 | [DocumentCloud](https://www.documentcloud.org/) | 10M+ public documents (post-release) |
 | [FOIA.gov](https://www.foia.gov/) | Agency contact info and statistics |
 
