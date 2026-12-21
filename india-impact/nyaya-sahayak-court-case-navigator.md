@@ -63,7 +63,7 @@ There is no consumer-facing legal tool that helps a litigant understand their ca
 
 1. NITI Aayog (2024). *Strategies for Reducing Pendency in Indian Courts*. Government of India.
 2. Vidhi Centre for Legal Policy (2023). *Justice Delivery in India: A Report on Court Infrastructure and Processes*.
-4. UNODC (2023). *Artificial Intelligence and Access to Justice*. United Nations Office on Drugs and Crime.
+3. UNODC (2023). *Artificial Intelligence and Access to Justice*. United Nations Office on Drugs and Crime.
 
 ## Open Source Adjacencies
 

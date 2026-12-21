@@ -10,7 +10,7 @@ identifiers:
     value: "https://github.com/AshayK003/hackathon-problem-statements"
 repository-code: "https://github.com/AshayK003/hackathon-problem-statements"
 date-released: 2026-12-21
-abstract: "A curated collection of 65 real-world problem statements for hackathons, capstone projects, and open-source contributions. Each problem is grounded in peer-reviewed research with linked datasets, affected stakeholder analysis, MVP scope, and risk assessment. Covers global health, agriculture, governance, water, education, legal access, and India-specific civic tech across 5 tracks: Global South Impact (12 AI/ML), US Civic Tech (10 LLM/data), India Impact (11 AI/agent), Frontier AI Platforms (12), and Rapid Prototypes (20 non-AI engineering)."
+abstract: "A curated collection of 75 real-world problem statements for hackathons, capstone projects, and open-source contributions. Each problem is grounded in peer-reviewed research with linked datasets, affected stakeholder analysis, MVP scope, and risk assessment. Covers global health, agriculture, governance, water, education, legal access, and India-specific civic tech across 5 tracks: Global South Impact (14 AI/ML), US Civic Tech (12 LLM/data), India Impact (13 AI/agent), Frontier AI Platforms (14), and Rapid Prototypes (22 non-AI engineering)."
 keywords:
   - hackathon
   - open-source

@@ -2,19 +2,19 @@
 
 ### Real-world problems for hackathons, college projects, and developer portfolios. Ready to build. Open for contributions.
 
-This is the largest curated collection of **real-world problem statements** (65 problems across 5 tracks) — built for hackathons, college major/minor projects, capstones, and developer portfolios. Every problem is grounded in actual data, peer-reviewed research, and serves real stakeholders — not hypotheticals.
+This is the largest curated collection of **real-world problem statements** (75 problems across 5 tracks) — built for hackathons, college major/minor projects, capstones, and developer portfolios. Every problem is grounded in actual data, peer-reviewed research, and serves real stakeholders — not hypotheticals.
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub Repo Stars](https://img.shields.io/badge/github-stars-social?style=social&label=Star)](https://github.com/AshayK003/hackathon-problem-statements)
-[![Problems](https://img.shields.io/badge/problems-65-8A2BE2)](INDEX.md)
+[![Problems](https://img.shields.io/badge/problems-75-8A2BE2)](INDEX.md)
 [![Research Papers Cited](https://img.shields.io/badge/papers-150%2B-blue)](INDEX.md)
 [![Datasets Linked](https://img.shields.io/badge/datasets-100%2B-success)](INDEX.md)
-[![Global South](https://img.shields.io/badge/Global%20South-12-brightgreen)](global-south-impact/)
-[![US Civic Tech](https://img.shields.io/badge/US%20Civic%20Tech-10-blue)](us-civic-tech/)
-[![India Impact](https://img.shields.io/badge/India%20Impact-11-orange)](india-impact/)
-[![Frontier AI](https://img.shields.io/badge/Frontier%20AI-12-purple)](frontier-platforms/)
-[![Rapid Prototypes](https://img.shields.io/badge/Rapid%20Prototypes-20-yellowgreen)](rapid-prototype/)
+[![Global South](https://img.shields.io/badge/Global%20South-14-brightgreen)](global-south-impact/)
+[![US Civic Tech](https://img.shields.io/badge/US%20Civic%20Tech-12-blue)](us-civic-tech/)
+[![India Impact](https://img.shields.io/badge/India%20Impact-13-orange)](india-impact/)
+[![Frontier AI](https://img.shields.io/badge/Frontier%20AI-14-purple)](frontier-platforms/)
+[![Rapid Prototypes](https://img.shields.io/badge/Rapid%20Prototypes-22-yellowgreen)](rapid-prototype/)
 
 ---
 
@@ -24,11 +24,11 @@ This is the largest curated collection of **real-world problem statements** (65 
 
 | Track | Format | Build Time | Best For |
 |-------|--------|-----------|----------|
-| 🌍 [Global South Impact](global-south-impact/) | **12 problems** | 8 weeks–18 months | Teams with ML + domain expertise |
-| 🇺🇸 [US Civic Tech](us-civic-tech/) | **10 problems** | 6–16 weeks | Teams building for consumer impact |
-| 🇮🇳 [India Impact](india-impact/) | **11 problems** | 8–16 weeks | Solo devs with DPI API experience |
-| 🧠 [Frontier AI Platforms](frontier-platforms/) | **12 problems** | 2–6 months | Solo devs tackling systemic risks |
-| ⚡ [Rapid Prototypes](rapid-prototype/) | **20 problems** | 2–6 weeks | Solo devs, weekend hackathons |
+| 🌍 [Global South Impact](global-south-impact/) | **14 problems** | 8 weeks–18 months | Teams with ML + domain expertise |
+| 🇺🇸 [US Civic Tech](us-civic-tech/) | **12 problems** | 6–16 weeks | Teams building for consumer impact |
+| 🇮🇳 [India Impact](india-impact/) | **13 problems** | 8–16 weeks | Solo devs with DPI API experience |
+| 🧠 [Frontier AI Platforms](frontier-platforms/) | **14 problems** | 2–6 months | Solo devs tackling systemic risks |
+| ⚡ [Rapid Prototypes](rapid-prototype/) | **22 problems** | 2–6 weeks | Solo devs, weekend hackathons |
 
 ---
 
@@ -121,7 +121,7 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 
 ### 🌍 [Global South Impact](global-south-impact/) — AI/ML for the Developing World
 
-**12 problems** that solve invisible infrastructure challenges in low-resource settings — where commercial SaaS doesn't compete because customers can't pay market rates.
+**14 problems** that solve invisible infrastructure challenges in low-resource settings — where commercial SaaS doesn't compete because customers can't pay market rates.
 
 | # | Problem | Impact | Build Time | Tags |
 |---|---------|--------|-----------|------|
@@ -137,6 +137,8 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 | 10 | [Climate-Resilient Housing Design](global-south-impact/climate-resilient-housing-design.md) | 1B+ in slums | 10–14 mo | `housing` `climate` `gen-AI` |
 | 11 | [Urban Heat Vulnerability Mapping](global-south-impact/urban-heat-vulnerability-mapping.md) | 3–6°C hotter cities | 10–14 wks | `climate` `urban` `geospatial` |
 | 12 | [Ocean Plastic River Watch](global-south-impact/ocean-plastic-river-watch.md) | 80% from 1,000 rivers | 8–10 wks | `environment` `satellite` `marine` |
+| 13 | [River Flood Early Warning for Ungauged Basins](global-south-impact/river-flood-early-warning-ungauged-basins.md) | Ungauged-basin flood deaths | 8–12 mo | `water` `climate` `deep-learning` |
+| 14 | [Index-Based Crop Insurance Payout Design](global-south-impact/index-based-crop-insurance-payout-design.md) | Payouts that never arrive | 5–7 mo | `agriculture` `insurance` `climate` |
 
 **🏁 Fastest MVP:** [Offline Crop Disease Diagnostics](global-south-impact/offline-crop-disease-diagnostics.md) (TFLite on-device, 5–7 months, solo-buildable)
 
@@ -144,7 +146,7 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 
 ### 🇺🇸 [US Civic Tech](us-civic-tech/) — Consumer Advocates for Broken Systems
 
-**10 problems** that navigate America's most opaque consumer-facing systems — medical billing, workers' comp, family court, FOIA, public comments, predatory lending, housing assistance, and school funding. Every one affects millions, has public data available, and currently has **no open-source consumer advocate**.
+**12 problems** that navigate America's most opaque consumer-facing systems — medical billing, workers' comp, family court, FOIA, public comments, predatory lending, housing assistance, and school funding. Every one affects millions, has public data available, and currently has **no open-source consumer advocate**.
 
 | # | Problem | Novelty | MVP Time | Why It Exists |
 |---|---------|---------|----------|---------------|
@@ -158,6 +160,8 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 | 08 | [HousingKey — Housing Program Navigator](us-civic-tech/housingkey-housing-program-navigator.md) | **8/10** | 10–12 wks | 20M+ households with worst-case housing needs |
 | 09 | [InformedYou — Consent Simplifier](us-civic-tech/informedyou-consent-simplifier.md) | 7/10 | 6 wks | Consent forms written at college level; avg US adult reads at 8th grade |
 | 10 | [SchoolEquityWatch — Funding Transparency](us-civic-tech/school-funding-transparency-analyzer.md) | 7/10 | 12–16 wks | High-poverty districts receive 16% less funding — data is buried |
+| 11 | [SNAP Recertification Navigator](us-civic-tech/snap-recertification-churn-navigator.md) | **9/10** | 6–8 wks | Eligible families lose benefits to paperwork |
+| 12 | [Eviction Record Sealing Screener](us-civic-tech/eviction-record-sealing-screener.md) | **9/10** | 6–10 wks | Dismissed filings still block housing |
 
 **🏁 Most defensible:** [Workers Compass](us-civic-tech/workers-compass-claim-navigator.md) ($50B workers' comp industry, **zero** consumer-facing competitors)
 
@@ -165,7 +169,7 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 
 ### 🇮🇳 [India Impact](india-impact/) — AI on India's DPI Layer
 
-**11 problems** targeting India's Digital Public Infrastructure (DPI). Unlike US civic tech (fragmented) or generic Global South problems (pre-DPI), India's plumbing is built — APIs exist for land records, court cases, agricultural prices, and 740+ government schemes. But the **intelligent application layer** is missing.
+**13 problems** targeting India's Digital Public Infrastructure (DPI). Unlike US civic tech (fragmented) or generic Global South problems (pre-DPI), India's plumbing is built — APIs exist for land records, court cases, agricultural prices, and 740+ government schemes. But the **intelligent application layer** is missing.
 
 | # | Problem | Type | MVP | Startup Potential |
 |---|---------|------|-----|------------------|
@@ -180,6 +184,8 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 | 09 | [Senior Fraud Shield — Digital Arrest Defense](india-impact/digital-arrest-senior-fraud-shield.md) | Scam drills + family alert graph | **4–6 wks** | ₹4,000 Cr lost in 3 yrs |
 | 10 | [EPFO Claim Tracker](india-impact/epfo-pension-claim-tracker.md) | Rejection decoder + escalation packs | **4–6 wks** | 7Cr+ subscribers |
 | 11 | [Ayushman Denial Reporter](india-impact/ayushman-denial-reporter.md) | Denial-rate map + grievance drafts | **3–5 wks** | 41Cr+ card holders |
+| 12 | [PMFBY Claim Verification with Satellite Evidence](india-impact/pmfby-satellite-claim-verification.md) | Satellite + photo evidence | **8–12 wks** | Crores insured, claims disputed post-harvest |
+| 13 | [Soil Health Card Fertilizer Advisory Audit](india-impact/soil-health-card-fertilizer-audit.md) | Card-vs-counter audit | **8–10 wks** | Wrong nutrients bought at the counter |
 
 **🏁 Best startup bet:** [Vyavastha](india-impact/vyavastha-msme-compliance-copilot.md) (MSMEs pay ₹13–17L/yr for compliance — will pay for a cheaper alternative)
 
@@ -187,7 +193,7 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 
 ### 🧠 [Frontier AI Platforms](frontier-platforms/) — AI Governance, Health & Systemic Risk
 
-**12 problems** at the frontier of AI application — algorithmic auditing, antimicrobial resistance, clinical trial equity, dementia care, wildfire resilience, and more. These sit where AI capability meets systemic risk. Each problem has a clear regulatory or scientific framework behind it.
+**14 problems** at the frontier of AI application — algorithmic auditing, antimicrobial resistance, clinical trial equity, dementia care, wildfire resilience, and more. These sit where AI capability meets systemic risk. Each problem has a clear regulatory or scientific framework behind it.
 
 | # | Problem | Domain | Build Time | Stack |
 |---|---------|--------|-----------|-------|
@@ -203,6 +209,8 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 | 10 | [SMB Cybersecurity Compliance](frontier-platforms/smb-cybersecurity-compliance.md) | Cybersecurity | 2–3 mo | NIST, CMMC, LLM |
 | 11 | [Misinformation Resilience (Indian Languages)](frontier-platforms/misinformation-resilience-indian-languages.md) | Misinformation | 3–4 mo | NLP, multimodal, Indic |
 | 12 | [Personalized Learning Path Generator](frontier-platforms/personalized-learning-path-generator.md) | Education | 3–4 mo | LLM, offline, ASER |
+| 13 | [Deepfake Detection Audit Benchmark](frontier-platforms/deepfake-detection-audit-benchmark.md) | Election media integrity | 3–4 mo | Benchmarks, laundering robustness, fairness |
+| 14 | [AI Agent Safety Evaluation Harness](frontier-platforms/ai-agent-safety-evaluation-harness.md) | Public-sector AI safety | 3–4 mo | Agent evals, harm refusal, sandboxing |
 
 **🏁 Fastest build:** [Algorithmic Bias Auditing](frontier-platforms/algorithmic-bias-auditing-platform.md) or [Perinatal Mental Health](frontier-platforms/perinatal-mental-health-platform.md) (2–3 months with existing frameworks)
 
@@ -210,7 +218,7 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 
 ### ⚡ [Rapid Prototypes](rapid-prototype/) — Build for Impact in a Weekend
 
-**20 non-AI ideas** scoped for solo developers and weekend hackathons. No AI, no computer vision — just solid engineering that changes lives. Pure CRUD, maps, WhatsApp bots, LoRa mesh networks, and SMS services.
+**22 non-AI ideas** scoped for solo developers and weekend hackathons. No AI, no computer vision — just solid engineering that changes lives. Pure CRUD, maps, WhatsApp bots, LoRa mesh networks, and SMS services.
 
 | # | Problem | Stack | Build Time | Learning Curve |
 |---|---------|-------|-----------|---------------|
@@ -234,6 +242,8 @@ A GitHub portfolio with one of these problems says more than five tutorial proje
 | **18** | [E-Waste Pickup with EPR Trail](rapid-prototype/household-ewaste-pickup-epr.md) | Booking + Marketplace + Ledger | **4–6 wks** | ★★★☆☆ |
 | **19** | [Stray-Bite & Sterilization Tracker](rapid-prototype/stray-bite-sterilization-tracker.md) | Maps + Crowdsource + PEP Finder | **4–6 wks** | ★★★☆☆ |
 | **20** | [Power-Cut Compensation Claimer](rapid-prototype/powercut-compensation-claimer.md) | Outage Log + Claim Gen | **2–4 wks** | ★★☆☆☆ |
+| **21** | [Bus Stop Infrastructure Audit](rapid-prototype/bus-stop-infrastructure-audit.md) | Maps + Crowdsource + OSM | **3–4 wks** | ★★☆☆☆ |
+| **22** | [Community Fridge Expiry & Sharing Tracker](rapid-prototype/community-fridge-expiry-tracker.md) | QR + Inventory + Expiry Alerts | **2–3 wks** | ★☆☆☆☆ |
 
 **🏁 24-hour hackathon pick:** [Village Grain Bank Manager](rapid-prototype/village-grain-bank-manager.md) or [Medicine Stock Visibility](rapid-prototype/medicine-stock-visibility.md)
 
@@ -302,7 +312,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Three ways to contribute:
 | Feature | This Repo | Typical Hackathon Problems |
 |---------|-----------|---------------------------|
 | **Real data sources** | ✅ Every problem has linked datasets and API endpoints | ❌ Vague or absent |
-| **Academic grounding** | ✅ 150+ papers cited across 65 problems | ❌ None |
+| **Academic grounding** | ✅ 150+ papers cited across 75 problems | ❌ None |
 | **Stakeholder analysis** | ✅ Quantified: who's affected, at what scale, with sources | ❌ None |
 | **MVP scope** | ✅ Build time estimated in weeks or months per problem | ❌ "Build something cool" |
 | **Open-source adjacencies** | ✅ 80+ existing OSS projects mapped per track | ❌ No landscape awareness |
@@ -356,20 +366,20 @@ Every problem in this repo had to pass **all** of these filters:
 
 ```
 hackathon-problem-statements/
-├── global-south-impact/       # 12 problems for the developing world
+├── global-south-impact/       # 14 problems for the developing world
 │   ├── README.md              # Track overview with quick-start guides
-│   └── 12 problem statements  # Each: problem, data, papers, OSS, criteria
-├── india-impact/              # 11 problems on India's DPI layer
+│   └── 14 problem statements  # Each: problem, data, papers, OSS, criteria
+├── india-impact/              # 13 problems on India's DPI layer
 │   ├── README.md              # Track overview with quick-start guides
-│   └── 11 problem statements
-├── us-civic-tech/             # 10 consumer/civic problems for the US
+│   └── 13 problem statements
+├── us-civic-tech/             # 12 consumer/civic problems for the US
 │   ├── README.md              # Track overview with novelty scores
-│   └── 10 problem statements
-├── rapid-prototype/           # 20 engineering problems, 2–6 weeks each
+│   └── 12 problem statements
+├── rapid-prototype/           # 22 engineering problems, 2–6 weeks each
 │   ├── README.md              # Track overview with week-by-week timelines
-│   └── 20 problem statements
-├── frontier-platforms/        # 12 AI-governance/health problems
-│   └── 12 problem statements  # Each: problem, regulatory framework, data
+│   └── 22 problem statements
+├── frontier-platforms/        # 14 AI-governance/health problems
+│   └── 14 problem statements  # Each: problem, regulatory framework, data
 ├── _PROBLEM_TEMPLATE.md       # Template for submitting new problems
 ├── INDEX.md                   # Master index — filterable by time, skill, domain
 ├── CONTRIBUTING.md            # How to contribute
@@ -382,10 +392,10 @@ hackathon-problem-statements/
 
 | Metric | Count |
 |--------|-------|
-| Total problem statements | **65** (and growing) |
+| Total problem statements | **75** (and growing) |
 | Tracks | **5** (Global South, US Civic Tech, India Impact, Frontier AI Platforms, Rapid Prototypes) |
-| AI/ML problems | **43** |
-| Pure engineering problems | **22** |
+| AI/ML problems | **51** |
+| Pure engineering problems | **24** |
 | Research papers cited | **150+** |
 | Datasets and APIs linked | **100+** |
 | Open-source adjacencies mapped | **80+** |

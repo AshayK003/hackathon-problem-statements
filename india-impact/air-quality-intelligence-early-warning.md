@@ -61,8 +61,8 @@ Each of these data sources exists in isolation. CPCB publishes raw hourly AQI nu
 
 ## Key Papers
 
-3. Central Pollution Control Board (2024). *National Air Quality Index: Methodology and Implementation*. MoEFCC.
-5. NASA ARSET (2022). *Satellite Remote Sensing for Air Quality Monitoring*.
+1. Central Pollution Control Board (2024). *National Air Quality Index: Methodology and Implementation*. MoEFCC.
+2. NASA ARSET (2022). *Satellite Remote Sensing for Air Quality Monitoring*.
 
 ## Open Source Adjacencies
 

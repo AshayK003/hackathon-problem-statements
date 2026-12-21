@@ -1,6 +1,6 @@
 # 🌍 Global South Impact
 
-**12 AI/ML projects** solving invisible infrastructure problems in the developing world.
+**14 AI/ML projects** solving invisible infrastructure problems in the developing world.
 
 ---
 
@@ -26,6 +26,8 @@ Each of these problems involves **AI coordinating fragmented, non-digitized acto
 | 10 | [Climate-Resilient Housing Design](climate-resilient-housing-design.md) | 1B+ in informal settlements | 10/10 | 8/10 | 10-14mo | Zero competitors |
 | 11 | [Urban Heat Vulnerability Mapping](urban-heat-vulnerability-mapping.md) | 3–6°C hotter cities | — | — | 10–14wks | Geospatial ML + satellite data |
 | 12 | [Ocean Plastic River Watch](ocean-plastic-river-watch.md) | 80% from 1,000 rivers | — | — | 8–10wks | Satellite + river-flow data |
+| 13 | [River Flood Early Warning for Ungauged Basins](river-flood-early-warning-ungauged-basins.md) | Ungauged-basin flood deaths | — | — | 8-12mo | ML forecasting + inundation mapping |
+| 14 | [Index-Based Crop Insurance Payout Design](index-based-crop-insurance-payout-design.md) | Failed-payout distrust | — | — | 5-7mo | Satellite rainfall triggers + backtesting |
 
 ## Quick Start by Builder Profile
 

@@ -51,9 +51,9 @@ The Employees' Provident Fund Organisation holds the retirement savings of crore
 
 ## Key Papers
 
-2. BusinessToday (Aug 2026). *PF claim delays: EPFO officers flag CITES glitches*.
-3. Lok Sabha Unstarred Q.2680 (Mar 2026). *Issues faced in pension claims* — government response on rejection rates.
-4. EPFO Annual Report — Claim settlement volumes and pendency statistics.
+1. BusinessToday (Aug 2026). *PF claim delays: EPFO officers flag CITES glitches*.
+2. Lok Sabha Unstarred Q.2680 (Mar 2026). *Issues faced in pension claims* — government response on rejection rates.
+3. EPFO Annual Report — Claim settlement volumes and pendency statistics.
 
 ## Open Source Adjacencies
 

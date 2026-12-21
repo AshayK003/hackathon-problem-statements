@@ -1,6 +1,6 @@
 # 🇮🇳 India Impact
 
-**11 projects** solving India's invisible infrastructure problems — where the DPI exists but the intelligent application layer doesn't.
+**13 projects** solving India's invisible infrastructure problems — where the DPI exists but the intelligent application layer doesn't.
 
 ---
 
@@ -27,6 +27,8 @@ Each of these problems targets a specific structural inefficiency in India's eco
 | 09 | [Senior Fraud Shield — Digital Arrest Defense](digital-arrest-senior-fraud-shield.md) | ~3L complaints, ₹4,000Cr lost in 3 yrs | 9/10 | 6/10 | 6/10 | 4-6w |
 | 10 | [EPFO Claim Tracker](epfo-pension-claim-tracker.md) | 7Cr+ subscribers, lakhs of claims stuck 20+ days | 8/10 | 6/10 | 6/10 | 4-6w |
 | 11 | [Ayushman Denial Reporter](ayushman-denial-reporter.md) | 41Cr+ card holders, cash demanded despite cashless cover | 8/10 | 6/10 | 6/10 | 3-5w |
+| 12 | [PMFBY Claim Verification with Satellite Evidence](pmfby-satellite-claim-verification.md) | Crores insured, claims disputed post-harvest | 8/10 | 5/10 | 7/10 | 8-12w |
+| 13 | [Soil Health Card Fertilizer Advisory Audit](soil-health-card-fertilizer-audit.md) | Crores of soil samples tested; advice unverified | 8/10 | 6/10 | 6/10 | 8-10w |
 
 ## Quick Start by Builder Profile
 
