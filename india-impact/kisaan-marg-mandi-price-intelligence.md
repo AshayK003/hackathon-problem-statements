@@ -65,7 +65,7 @@ This information asymmetry is not a technical problem — it is a missing AI lay
 
 ## Open Source Adjacencies
 
-- [CEDA Agri Market Data](https://ceda.ashoka.edu.in/) — Ashoka University's agricultural market dataset
+- [CEDA Agri Market Data](https://ceda.ifre.org.in/) — Ashoka University's agricultural market dataset
 - [Farmonaut API](https://www.farmonaut.com/) — Satellite-based crop monitoring (B2B, but has API)
 - [Open Food Facts India](https://in.openfoodfacts.org/) — Open food product database
 

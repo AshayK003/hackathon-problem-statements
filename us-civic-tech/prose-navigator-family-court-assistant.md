@@ -54,7 +54,7 @@ A procedurally-guided family court assistant that:
 
 | Source | Description |
 |---|---|
-| [CourtListener API](https://www.courtlistener.com/api/) | Millions of federal and state court opinions |
+| [CourtListener API](https://wiki.free.law/c/courtlistener/help/api) | Millions of federal and state court opinions |
 | [RECAP](https://www.courtlistener.com/recap/) | 10M+ PACER documents (free access to federal dockets) |
 | [LII / Cornell Legal Information Institute](https://www.law.cornell.edu/) | Open-access legal definitions and statutes |
 | State court websites | Official forms, instructions, filing rules |

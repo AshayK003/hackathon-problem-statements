@@ -52,8 +52,6 @@ $200K annual cost per chronically homeless person (ED visits, jail, shelter) vs.
 
 - Vajiac et al. (2024) — "Preventing Eviction-Caused Homelessness through ML-Informed Rental Assistance" — *AAAI 2024*. 28% improvement, fair across race/gender
 - Allegheny County CMU DSSG (2023) — "Data-Driven Models for Eviction Prevention"
-- Culhane et al. (2021) — "Using Integrated Data Systems to Address Homelessness" — *ANNALS AAPSS*
-- Byrne et al. (2019) — "Predicting Homelessness Among Veterans" — *HSR*
 
 ## Open Source Adjacencies
 

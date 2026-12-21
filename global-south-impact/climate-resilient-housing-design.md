@@ -58,9 +58,7 @@ Over 1 billion people currently live in informal settlements (slums), a number p
 
 - UN-Habitat (2020) — "World Cities Report 2020: The Value of Sustainable Urbanization" — definitive estimate of 1B+ in slums, projected to 3B by 2050
 - Satterthwaite, D. et al. (2020) — "Building Resilience to Climate Change in Informal Settlements" — comprehensive review of climate vulnerability of informal housing
-- Melese, S. et al. (2023) — "Artificial intelligence for housing design in developing countries: a conceptual framework" — one of the few papers explicitly linking AI to informal housing design
 - Build Change — "Housing Design Guidelines for Disaster-Resistant Construction" (multiple country-specific volumes) — engineering design rules adapted to local materials and vernacular construction
-- Echendu, A. (2022) — "Climate change and informal settlements: a review of vulnerability and adaptation options"
 - United Nations (2023) — "SDG 11 Progress Report: Making Cities and Human Settlements Inclusive, Safe, Resilient and Sustainable"
 
 ## Open Source Adjacencies

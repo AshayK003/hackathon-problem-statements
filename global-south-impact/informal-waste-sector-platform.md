@@ -51,7 +51,6 @@ Over 2 billion people worldwide lack access to formal waste collection services.
 ## Key Papers
 
 - Wilson, D. et al. (2006) — "Role of informal sector recycling in waste management in developing countries" — foundational study establishing 15–20M worker estimate
-- Harfadli, M. et al. (2024) — "Computer vision and IoT for waste classification: a systematic review" — comprehensive review of CV approaches adapted for LMIC contexts
 - Medina, M. (2008) — "The informal recycling sector in developing countries: organizing waste pickers" — socio-economic framework and organizational models
 - Velis, C. et al. (2012) — "Resource recovery from waste: business models for energy, nutrient and water reuse" — circular economy frameworks applicable to informal sector
 

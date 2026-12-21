@@ -52,8 +52,6 @@ Ayushman Bharat PM-JAY is the world's largest health assurance scheme — over 4
 ## Key Papers
 
 1. Times of India (2025). *Hospitals asking for money biggest chunk of Ayushman Bharat grievances*.
-2. Economic Times (2025). *Hospitals demand cash, poor quality of service; issues surge in grievance system*.
-3. News18 (2025). *Where and how to complain if hospital denies treatment* — 41cr cards, 14555 route.
 4. NHA anti-fraud reports — Hospital de-empanelment statistics.
 
 ## Open Source Adjacencies

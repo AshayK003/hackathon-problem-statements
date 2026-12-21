@@ -8,7 +8,7 @@ This is the largest curated collection of **real-world problem statements** (65 
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub Repo Stars](https://img.shields.io/badge/github-stars-social?style=social&label=Star)](https://github.com/AshayK003/hackathon-problem-statements)
 [![Problems](https://img.shields.io/badge/problems-65-8A2BE2)](INDEX.md)
-[![Research Papers Cited](https://img.shields.io/badge/papers-200%2B-blue)](INDEX.md)
+[![Research Papers Cited](https://img.shields.io/badge/papers-150%2B-blue)](INDEX.md)
 [![Datasets Linked](https://img.shields.io/badge/datasets-100%2B-success)](INDEX.md)
 [![Global South](https://img.shields.io/badge/Global%20South-12-brightgreen)](global-south-impact/)
 [![US Civic Tech](https://img.shields.io/badge/US%20Civic%20Tech-10-blue)](us-civic-tech/)
@@ -302,7 +302,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Three ways to contribute:
 | Feature | This Repo | Typical Hackathon Problems |
 |---------|-----------|---------------------------|
 | **Real data sources** | ✅ Every problem has linked datasets and API endpoints | ❌ Vague or absent |
-| **Academic grounding** | ✅ 200+ peer-reviewed papers cited across 65 problems | ❌ None |
+| **Academic grounding** | ✅ 150+ papers cited across 65 problems | ❌ None |
 | **Stakeholder analysis** | ✅ Quantified: who's affected, at what scale, with sources | ❌ None |
 | **MVP scope** | ✅ Build time estimated in weeks or months per problem | ❌ "Build something cool" |
 | **Open-source adjacencies** | ✅ 80+ existing OSS projects mapped per track | ❌ No landscape awareness |
@@ -386,7 +386,7 @@ hackathon-problem-statements/
 | Tracks | **5** (Global South, US Civic Tech, India Impact, Frontier AI Platforms, Rapid Prototypes) |
 | AI/ML problems | **43** |
 | Pure engineering problems | **22** |
-| Research papers cited | **200+** |
+| Research papers cited | **150+** |
 | Datasets and APIs linked | **100+** |
 | Open-source adjacencies mapped | **80+** |
 | Domains covered | **22+** (health, agriculture, governance, education, water, housing, energy, labor, finance, science, legal, climate, transparency, infrastructure, environment, cybersecurity, mental health, food security, AI governance, clinical research, transportation, public safety, misinformation) |

@@ -53,11 +53,7 @@ Regulations exploding: CCPA, GDPR, HIPAA, PCI-DSS, CMMC, 15+ state privacy laws.
 
 ## Key Papers
 
-- SMB Cybersecurity Challenges (2023) — *IEEE Access*. 500+ SMBs: 87% no dedicated security staff
-- Automated Compliance Framework (2022) — *J Cybersecurity and Privacy*
 - Lallie et al. (2021) — "Cyber security in the age of COVID-19" — *Computers & Security*
-- CMMC Analysis (2024) — *J Strategic Security*. SMB defense contractor burden
-- AI for Regulatory Compliance Review (2023) — *Artificial Intelligence and Law*
 
 ## Open Source Adjacencies
 

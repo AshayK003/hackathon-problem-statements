@@ -66,7 +66,7 @@ The government's own myScheme.gov.in portal took a step in the right direction b
 ## Key Papers
 
 1. NeGD (2024). *myScheme Architecture: One-Stop Access for Government Schemes*. National e-Governance Division, MeitY.
-2. Dreze, J. & Sen, A. (2023). *Hunger and Public Action: India's Welfare Challenge*. Oxford University Press.
+2. Dreze, J. & Sen, A. (1989). *Hunger and Public Action*. Oxford University Press.
 3. World Bank (2023). *Social Protection in India: A Review*. World Bank Group Social Protection Series.
 4. NITI Aayog (2024). *SDG India Index 2024: Social Welfare and Inclusion*. Government of India.
 5. Dreze, J. (2020). *The BSP Approach: Basic Income, Social Protection, and Public Action*. Economic & Political Weekly.

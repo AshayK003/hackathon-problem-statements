@@ -69,9 +69,9 @@ A housing assistance navigator that:
 
 ## Open Source Adjacencies
 
-- [Housing Insights](https://github.com/codefordc/housing-insights) — DC-area housing data explorer
+- [Housing Insights](https://github.com/focusconsulting/housing-insights) — DC-area housing data explorer
 - [National Housing Preservation Database](https://preservationdatabase.org/) — Preservation database API
-- [HUD Data API](https://www.huduser.gov/portal/dataset/hud-data-api.html) — Multiple HUD datasets via API
+- [HUD Fair Market Rents API](https://www.huduser.gov/portal/dataset/fmr-api.html) — Fair Market Rents dataset via API
 - [PolicyMap](https://www.policymap.com/) — Commercial; open-data patterns to follow
 - District Dirty Data — Housing data cleaning tools
 

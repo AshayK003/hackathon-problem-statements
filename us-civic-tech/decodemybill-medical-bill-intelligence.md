@@ -60,8 +60,6 @@ An AI-powered medical bill intelligence platform that:
 
 ## Key Papers
 
-- Health Affairs (2023) — 80% error rate in hospital billing study
-- JAMA (2021) — Patient comprehension of medical billing codes
 - KFF (2024) — Medical debt in the United States
 - Consumer Financial Protection Bureau (2022) — Medical debt credit reporting
 

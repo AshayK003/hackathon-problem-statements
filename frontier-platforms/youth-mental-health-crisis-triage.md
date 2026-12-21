@@ -49,7 +49,6 @@ status: published
 
 ## Key Papers
 
-- Su et al. (2020) — "ML for Suicide Risk Prediction in Children" — *Translational Psychiatry*. AUC 0.81-0.86
 - Penfold et al. (2021) — "Predicting Suicide Attempts Among Adolescents" — *J Affective Disorders*. AUC 0.80-0.86
 - Baba & Bunji (2023) — "Prediction of MH Using Annual Student Survey" — *JMIR Mental Health*. LightGBM AUC 0.838
 - Xu et al. (2023) — "Mental-LLM: LLMs for Mental Health Prediction" — *arXiv*

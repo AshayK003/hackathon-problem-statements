@@ -50,8 +50,8 @@ $800K/day lost revenue per trial delay. Screen failure rates hit 51%. Black pati
 
 ## Key Papers
 
-- Jin et al. (2024) — "Matching patients to clinical trials with LLMs" — *Nature Communications*. 87.3% accuracy
-- Miller et al. (2024) — "PRISM: Semantic Clinical Trial Matching" — *Nature Digital Medicine*. 35x cheaper than GPT-4
+- Jin et al. (2024) — "Matching patients to clinical trials with large language models" — *Nature Communications*. 87.3% accuracy
+- Gupta et al. (2024) — "PRISM: Semantic Clinical Trial Matching" — *Nature Digital Medicine*. 35x cheaper than GPT-4
 - Zhang et al. (2020) — "DeepEnroll: Deep Embedding for Patient-Trial Matching" — *arXiv*. 12.4% F1 improvement
 - Stubbs et al. (2019) — "Cohort selection: n2c2 2018 shared task" — *JAMIA*. Best system 0.91 F1
 

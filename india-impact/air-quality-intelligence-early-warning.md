@@ -53,7 +53,7 @@ Each of these data sources exists in isolation. CPCB publishes raw hourly AQI nu
 |--------|-------------|
 | [CPCB CAAQMS](https://app.cpcbccr.com/ccr/#/caaqm-dashboard-all/caaqm-landing) | 300+ real-time air quality monitoring stations (hourly PM2.5, PM10, NOx, SO2, O3, CO) |
 | [SAFAR](https://safar.tropmet.res.in/) | Air quality forecasts for 10 Indian cities (seasonal) |
-| [MODIS MAIAC](https://lpdaac.usgs.gov/products/mcd19a2v061/) | Aerosol Optical Depth at 1km resolution (daily) |
+| [MODIS MAIAC](https://www.earthdata.nasa.gov/data/catalog/lpcloud-mcd19a2v061-061) | Aerosol Optical Depth at 1km resolution (daily) |
 | [Sentinel-5P](https://sentinels.copernicus.eu/copernicus/sentinel-5p) | NO2, SO2, CO, HCHO column concentrations (urban scale) |
 | [ERA5](https://cds.climate.copernicus.eu/) | Hourly meteorological fields (wind, temperature, PBL height, humidity) |
 | [IMD Gridded Data](https://mausam.imd.gov.in/) | District-level weather forecasts and rainfall |
@@ -61,10 +61,7 @@ Each of these data sources exists in isolation. CPCB publishes raw hourly AQI nu
 
 ## Key Papers
 
-1. GBD MAPS Working Group (2024). *Burden of Disease Attributable to Air Pollution in India*. Lancet Planetary Health.
-2. Dey, S. et al. (2023). *Satellite-based air quality monitoring in India: progress and gaps*. Current Science.
 3. Central Pollution Control Board (2024). *National Air Quality Index: Methodology and Implementation*. MoEFCC.
-4. Guttikunda, S. & Jawahar, P. (2023). *Source apportionment of PM2.5 in Indian cities*. Urban Emissions.
 5. NASA ARSET (2022). *Satellite Remote Sensing for Air Quality Monitoring*.
 
 ## Open Source Adjacencies

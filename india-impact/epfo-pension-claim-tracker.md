@@ -43,7 +43,7 @@ The Employees' Provident Fund Organisation holds the retirement savings of crore
 
 | Source | Description |
 |--------|-------------|
-| [EPFO Member Portal](https://www.epfindia.gov.in/) | Claim status endpoints and reason codes to decode |
+| [EPFO Member Portal](https://www.epfo.gov.in/) | Claim status endpoints and reason codes to decode |
 | [EPFiGMS](https://epfigms.gov.in/) | Grievance workflow to mirror in escalation packs |
 | [CPGRAMS](https://pgportal.gov.in/) | Central grievance escalation route |
 | [Lok Sabha Q&A](https://sansad.in/) | Parliamentary questions on pension rejection rates |
@@ -51,7 +51,6 @@ The Employees' Provident Fund Organisation holds the retirement savings of crore
 
 ## Key Papers
 
-1. MoneyControl (2026). *EPFO's 2-day claim promise falters, officers raise alarm over 20-day pendency*.
 2. BusinessToday (Aug 2026). *PF claim delays: EPFO officers flag CITES glitches*.
 3. Lok Sabha Unstarred Q.2680 (Mar 2026). *Issues faced in pension claims* — government response on rejection rates.
 4. EPFO Annual Report — Claim settlement volumes and pendency statistics.

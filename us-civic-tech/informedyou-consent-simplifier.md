@@ -65,8 +65,7 @@ An AI-powered consent form simplifier that:
 
 ## Key Papers
 
-- Paasche-Orlow et al. (2021) — Readability of consent forms (JAMA Internal Medicine)
-- Tamariz et al. (2022) — Health literacy and informed consent
+- Paasche-Orlow et al. (2003) — "Readability standards for informed-consent forms as compared with actual readability" — *New England Journal of Medicine*
 - FDA (2023) — Draft guidance on informed consent readability
 - AMA — Health literacy and patient safety recommendations
 - National Academies — Health literacy framework for informed consent

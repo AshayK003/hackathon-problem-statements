@@ -51,10 +51,10 @@ Family caregivers face agonizing decisions daily: when to take away car keys, mo
 ## Key Papers
 
 - Assistive Intelligence Framework (2025) — "AI-Powered Technologies Across the Dementia Continuum" — *MDPI*
-- Saha et al. (2026) — "Mapping Caregiver Needs to AI Chatbot Design" — *ACM Trans Computing for Healthcare*
+- Shi et al. (2026) — "Mapping Caregiver Needs to AI Chatbot Design" — *ACM Trans Computing for Healthcare*
 - Sun et al. (2025) — "Interactive AI Technology for Dementia Caregivers" — *J Technology in Human Services*
 - UCSF Care Ecosystem — Validated remote collaborative dementia care model
-- Wimo et al. (2023) — "The worldwide costs of dementia 2023" — *J Alzheimer's Disease*
+- Wimo et al. (2023) — "The worldwide costs of dementia in 2019" — *Alzheimer's & Dementia*
 
 ## Open Source Adjacencies
 

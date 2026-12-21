@@ -60,9 +60,7 @@ An intelligent public records assistant that:
 
 ## Key Papers
 
-- Cuillier (2019) — The future of FOIA: technology and transparency
-- Micinski (2021) — Machine learning for FOIA request optimization
-- Kwoka (2018) — Saving the Freedom of Information Act (FOIA Inc.)
+- Kwoka (2021) — Saving the Freedom of Information Act
 - Reporters Committee for Freedom of the Press — FOIA litigation guide
 
 ## Open Source Adjacencies
@@ -70,7 +68,7 @@ An intelligent public records assistant that:
 - [MuckRock](https://github.com/MuckRock/muckrock) — Drupal-based FOIA filing platform (full-stack)
 - [FOIA Machine](https://github.com/MuckRock/foiamachine) — basic tracking (unmaintained)
 - DocumentCloud — document management
-- [foia.gov developer resources](https://www.foia.gov/developer.html) — API docs
+- [foia.gov developer resources](https://www.foia.gov/developer/) — API docs
 
 ## Success Criteria
 

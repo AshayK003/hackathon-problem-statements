@@ -45,12 +45,6 @@ Every day, approximately 712 women die from preventable causes related to pregna
 - **Kaggle Maternal Health Risk Dataset** — curated vital signs + risk labels for rapid prototyping
 - **Maternal Mortality Estimation Inter-Agency Group (MMEIG)** — country-level mortality trends and cause-of-death distributions
 
-## Key Papers
-
-- Kassahun, A. et al. (2024) — "Machine learning for maternal health risk prediction in low-resource settings" — systematic review of ML approaches for LMIC contexts
-- Rocha, T. et al. (2021) — "Using DATASUS for maternal health surveillance: opportunities and challenges" — demonstrates large-scale Brazilian data utility
-- Scientific Reports (2025) — "Ensemble methods outperform single classifiers for pregnancy complication prediction in South Asian cohorts"
-- WashU / ICPI (2025) — "Transfer learning from high-resource EHR to LMIC community health worker data for preterm birth prediction"
 
 ## Open Source Adjacencies
 
